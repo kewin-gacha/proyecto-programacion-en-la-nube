@@ -8,6 +8,7 @@ COPY requirements.txt .
 RUN pip install --no-cache-dir -r requirements.txt
 COPY --chmod=644 *.py ./
 COPY --chmod=644 estilo.css ./
+COPY --chmod=644 assets/fonts/*.ttf assets/fonts/*-OFL.txt ./assets/fonts/
 RUN useradd --create-home --uid 10001 appuser
 USER appuser
 EXPOSE 7860

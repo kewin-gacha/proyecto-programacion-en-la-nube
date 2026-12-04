@@ -45,3 +45,18 @@ El plan Free puede suspenderse por inactividad; la cuota de Google y el contador
 ## Corrección visual 1.3
 
 Se corrigió la mezcla de fondos claros fijos y texto del tema oscuro. Las superficies, tablas, pestañas y textos usan ahora la paleta del tema activo. Se ajustaron botones y textos secundarios para alcanzar contraste de lectura. La prueba automatizada comprobó 216 combinaciones en cinco pestañas y dos temas, con vistas de 1440 y 390 px. El indicador de conexión ya refleja una verificación exitosa en la sesión. Las capturas están en `evidencias/temas`.
+
+## ARQ / NUBE — Versión 2.0
+
+Ampliación del proyecto: identidad editorial industrial, diagramas numerados, Laboratorio de decisiones y dossier independiente. Las cuatro funciones del Manual 08 se conservan.
+
+- Matriz ponderada con inicialización neutral y sensibilidad al retirar criterios.
+- Alcance por conexiones mediante búsqueda en anchura; no es simulación de disponibilidad.
+- Plan de validación con prioridad didáctica y evidencia de aceptación.
+- Dossier de cinco archivos que conserva los juicios y excluye el chat.
+- 52 pruebas de código; verificación de navegador de CTA, carga, matriz, alcance, descarga y móvil.
+- 308 comprobaciones de contraste locales entre seis pestañas y dos temas.
+- Presentación de 15 diapositivas, PDF y guion por integrante en `docs/entrega/arq02`.
+- Cuaderno de construcción actualizado: 43 celdas, módulos nuevos y fuentes con licencia OFL.
+
+La identidad se documenta en GUIA_VISUAL_ARQ02.md y la metodología en VALOR_AGREGADO_ARQ02.md. El registro final de publicación se entrega con el paquete descargable; las pruebas locales no sustituyen la verificación del servicio en Render.

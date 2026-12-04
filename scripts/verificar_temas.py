@@ -41,10 +41,10 @@ with sync_playwright() as p:
         pagina = navegador.new_page(viewport={'width':1440,'height':1050}, color_scheme=tema)
         pagina.goto(url + ('&' if '?' in url else '?') + '__theme=' + tema, wait_until='domcontentloaded', timeout=90000)
         pagina.get_by_role('button',name='Probar conexión con Gemini',exact=True).wait_for(timeout=90000)
-        for tab in ['Inicio', 'Diseñar', 'Plantillas', 'Revisar', 'Preguntar']:
+        for tab in ['Inicio', 'Diseñar', 'Plantillas', 'Revisar', 'Preguntar', 'Laboratorio']:
             pagina.get_by_role('tab',name=tab,exact=True).click()
             pagina.wait_for_timeout(250)
-            seleccion = pagina.locator('.prose p, .prose th, .prose td, .prose h2, .prose h3, .metrica strong, .metrica span, button[role="tab"], button.primary')
+            seleccion = pagina.locator('.hero-title p, .hero-system .micro, .panel-heading b, .hero-authors>span, .section-lead h2, .prose p, .prose th, .prose td, .prose h2, .prose h3, .metrica strong, .metrica span, button[role="tab"], button.primary')
             for elemento in seleccion.all():
                 if not elemento.is_visible() or not elemento.inner_text().strip():
                     continue
@@ -61,4 +61,4 @@ with sync_playwright() as p:
         pagina.close()
     navegador.close()
 (salida/'contraste.json').write_text(json.dumps(registro,ensure_ascii=False,indent=2))
-print(f'{len(registro)} comprobaciones de contraste aprobadas en cinco pestañas y dos temas; vistas de 1440 y 390 px.')
+print(f'{len(registro)} comprobaciones de contraste aprobadas en seis pestañas y dos temas; vistas de 1440 y 390 px.')

@@ -1,0 +1,2042 @@
+[
+  {
+    "slide": 1,
+    "text": "EXPEDIENTE 02 / DISEÑO DE SISTEMAS",
+    "font": "mono",
+    "size": 9,
+    "box": [
+      36,
+      25,
+      820,
+      20
+    ]
+  },
+  {
+    "slide": 1,
+    "text": "01 / 15",
+    "font": "mono",
+    "size": 9,
+    "box": [
+      866,
+      25,
+      58,
+      20
+    ]
+  },
+  {
+    "slide": 1,
+    "text": "USTA / COMPUTACIÓN EN LA NUBE / MARÍA JOSÉ · KEWIN · JUAN FELIPE · ANGELO",
+    "font": "mono",
+    "size": 7.5,
+    "box": [
+      36,
+      514,
+      780,
+      15
+    ]
+  },
+  {
+    "slide": 1,
+    "text": "02",
+    "font": "display",
+    "size": 162.5,
+    "box": [
+      18,
+      35,
+      145,
+      165
+    ]
+  },
+  {
+    "slide": 1,
+    "text": "ARQ /\nNUBE",
+    "font": "display",
+    "size": 65,
+    "box": [
+      20,
+      270,
+      146,
+      140
+    ]
+  },
+  {
+    "slide": 1,
+    "text": "ARQUITECTO\nEN LA NUBE",
+    "font": "display",
+    "size": 103,
+    "box": [
+      220,
+      85,
+      700,
+      215
+    ]
+  },
+  {
+    "slide": 1,
+    "text": "Una propuesta se genera.\nUna arquitectura se defiende.",
+    "font": "sans",
+    "size": 27,
+    "box": [
+      224,
+      324,
+      630,
+      65
+    ]
+  },
+  {
+    "slide": 1,
+    "text": "03",
+    "font": "display",
+    "size": 53.5,
+    "box": [
+      224,
+      425,
+      80,
+      60
+    ]
+  },
+  {
+    "slide": 1,
+    "text": "NUBES",
+    "font": "mono",
+    "size": 9,
+    "box": [
+      310,
+      443,
+      120,
+      20
+    ]
+  },
+  {
+    "slide": 1,
+    "text": "06",
+    "font": "display",
+    "size": 53.5,
+    "box": [
+      450,
+      425,
+      80,
+      60
+    ]
+  },
+  {
+    "slide": 1,
+    "text": "REFERENCIAS",
+    "font": "mono",
+    "size": 9,
+    "box": [
+      536,
+      443,
+      120,
+      20
+    ]
+  },
+  {
+    "slide": 1,
+    "text": "08",
+    "font": "display",
+    "size": 53.5,
+    "box": [
+      676,
+      425,
+      80,
+      60
+    ]
+  },
+  {
+    "slide": 1,
+    "text": "CONTROLES",
+    "font": "mono",
+    "size": 9,
+    "box": [
+      762,
+      443,
+      120,
+      20
+    ]
+  },
+  {
+    "slide": 1,
+    "text": "MARÍA JOSÉ ZEA · KEWIN DAMIAN GACHA GUAYACAN · JUAN FELIPE PEÑA · ANGELO PEDROZA",
+    "font": "sans",
+    "size": 8.2,
+    "box": [
+      224,
+      487,
+      670,
+      18
+    ]
+  },
+  {
+    "slide": 2,
+    "text": "01 / EL PROBLEMA",
+    "font": "mono",
+    "size": 9,
+    "box": [
+      36,
+      25,
+      820,
+      20
+    ]
+  },
+  {
+    "slide": 2,
+    "text": "02 / 15",
+    "font": "mono",
+    "size": 9,
+    "box": [
+      866,
+      25,
+      58,
+      20
+    ]
+  },
+  {
+    "slide": 2,
+    "text": "USTA / COMPUTACIÓN EN LA NUBE / MARÍA JOSÉ · KEWIN · JUAN FELIPE · ANGELO",
+    "font": "mono",
+    "size": 7.5,
+    "box": [
+      36,
+      514,
+      780,
+      15
+    ]
+  },
+  {
+    "slide": 2,
+    "text": "UN DIAGRAMA\nNO ES UNA\nDECISIÓN.",
+    "font": "display",
+    "size": 102,
+    "box": [
+      36,
+      83,
+      665,
+      300
+    ]
+  },
+  {
+    "slide": 2,
+    "text": "Elegir un servicio exige explicar la alternativa,\nel riesgo y la evidencia que todavía falta.",
+    "font": "sans",
+    "size": 21,
+    "box": [
+      40,
+      400,
+      610,
+      56
+    ]
+  },
+  {
+    "slide": 2,
+    "text": "01",
+    "font": "mono",
+    "size": 11,
+    "box": [
+      752,
+      94,
+      154,
+      24
+    ]
+  },
+  {
+    "slide": 2,
+    "text": "ELEGIR",
+    "font": "display",
+    "size": 35,
+    "box": [
+      752,
+      123,
+      160,
+      44
+    ]
+  },
+  {
+    "slide": 2,
+    "text": "¿Con qué criterio?",
+    "font": "sans",
+    "size": 13,
+    "box": [
+      752,
+      172,
+      152,
+      36
+    ]
+  },
+  {
+    "slide": 2,
+    "text": "02",
+    "font": "mono",
+    "size": 11,
+    "box": [
+      752,
+      219,
+      154,
+      24
+    ]
+  },
+  {
+    "slide": 2,
+    "text": "COMPROBAR",
+    "font": "display",
+    "size": 35,
+    "box": [
+      752,
+      248,
+      160,
+      44
+    ]
+  },
+  {
+    "slide": 2,
+    "text": "¿Qué valida el código?",
+    "font": "sans",
+    "size": 13,
+    "box": [
+      752,
+      297,
+      152,
+      36
+    ]
+  },
+  {
+    "slide": 2,
+    "text": "03",
+    "font": "mono",
+    "size": 11,
+    "box": [
+      752,
+      344,
+      154,
+      24
+    ]
+  },
+  {
+    "slide": 2,
+    "text": "DEFENDER",
+    "font": "display",
+    "size": 35,
+    "box": [
+      752,
+      373,
+      160,
+      44
+    ]
+  },
+  {
+    "slide": 2,
+    "text": "¿Qué evidencia falta?",
+    "font": "sans",
+    "size": 13,
+    "box": [
+      752,
+      422,
+      152,
+      36
+    ]
+  },
+  {
+    "slide": 3,
+    "text": "02 / SISTEMA DE TRABAJO",
+    "font": "mono",
+    "size": 9,
+    "box": [
+      36,
+      25,
+      820,
+      20
+    ]
+  },
+  {
+    "slide": 3,
+    "text": "03 / 15",
+    "font": "mono",
+    "size": 9,
+    "box": [
+      866,
+      25,
+      58,
+      20
+    ]
+  },
+  {
+    "slide": 3,
+    "text": "USTA / COMPUTACIÓN EN LA NUBE / MARÍA JOSÉ · KEWIN · JUAN FELIPE · ANGELO",
+    "font": "mono",
+    "size": 7.5,
+    "box": [
+      36,
+      514,
+      780,
+      15
+    ]
+  },
+  {
+    "slide": 3,
+    "text": "UNA IDEA. TRES NUBES.",
+    "font": "display",
+    "size": 61,
+    "box": [
+      36,
+      66,
+      888,
+      100
+    ]
+  },
+  {
+    "slide": 3,
+    "text": "Una decisión\nque podemos\nexplicar.",
+    "font": "display",
+    "size": 43,
+    "box": [
+      36,
+      181,
+      230,
+      175
+    ]
+  },
+  {
+    "slide": 3,
+    "text": "IA + CATÁLOGO\n+ REGLAS\n+ CRITERIO HUMANO",
+    "font": "mono",
+    "size": 12,
+    "box": [
+      36,
+      365,
+      228,
+      72
+    ]
+  },
+  {
+    "slide": 4,
+    "text": "03 / ARQUITECTURA DE LA APLICACIÓN",
+    "font": "mono",
+    "size": 9,
+    "box": [
+      36,
+      25,
+      820,
+      20
+    ]
+  },
+  {
+    "slide": 4,
+    "text": "04 / 15",
+    "font": "mono",
+    "size": 9,
+    "box": [
+      866,
+      25,
+      58,
+      20
+    ]
+  },
+  {
+    "slide": 4,
+    "text": "USTA / COMPUTACIÓN EN LA NUBE / MARÍA JOSÉ · KEWIN · JUAN FELIPE · ANGELO",
+    "font": "mono",
+    "size": 7.5,
+    "box": [
+      36,
+      514,
+      780,
+      15
+    ]
+  },
+  {
+    "slide": 4,
+    "text": "LA IA PROPONE. EL CÓDIGO COMPRUEBA.",
+    "font": "display",
+    "size": 53,
+    "box": [
+      36,
+      66,
+      888,
+      100
+    ]
+  },
+  {
+    "slide": 4,
+    "text": "NAVEGADOR",
+    "font": "display",
+    "size": 28,
+    "box": [
+      49,
+      261,
+      134,
+      38
+    ]
+  },
+  {
+    "slide": 4,
+    "text": "PROYECTO / PREGUNTA",
+    "font": "mono",
+    "size": 9,
+    "box": [
+      49,
+      306,
+      134,
+      45
+    ]
+  },
+  {
+    "slide": 4,
+    "text": "GRADIO",
+    "font": "display",
+    "size": 28,
+    "box": [
+      258,
+      261,
+      142,
+      38
+    ]
+  },
+  {
+    "slide": 4,
+    "text": "ESTADO POR SESIÓN",
+    "font": "mono",
+    "size": 9,
+    "box": [
+      258,
+      306,
+      142,
+      45
+    ]
+  },
+  {
+    "slide": 4,
+    "text": "GEMINI",
+    "font": "display",
+    "size": 28,
+    "box": [
+      479,
+      172,
+      176,
+      38
+    ]
+  },
+  {
+    "slide": 4,
+    "text": "JSON / CONVERSACIÓN",
+    "font": "mono",
+    "size": 9,
+    "box": [
+      479,
+      217,
+      176,
+      45
+    ]
+  },
+  {
+    "slide": 4,
+    "text": "CATÁLOGO + REGLAS",
+    "font": "display",
+    "size": 16.5,
+    "box": [
+      479,
+      345,
+      176,
+      38
+    ]
+  },
+  {
+    "slide": 4,
+    "text": "VALIDACIÓN / EQUIVALENCIAS",
+    "font": "mono",
+    "size": 9,
+    "box": [
+      479,
+      390,
+      176,
+      45
+    ]
+  },
+  {
+    "slide": 4,
+    "text": "DOSSIER",
+    "font": "display",
+    "size": 28,
+    "box": [
+      732,
+      261,
+      179,
+      38
+    ]
+  },
+  {
+    "slide": 4,
+    "text": "DIAGRAMA / DECISIONES",
+    "font": "mono",
+    "size": 9,
+    "box": [
+      732,
+      306,
+      179,
+      45
+    ]
+  },
+  {
+    "slide": 4,
+    "text": "LABORATORIO: CÓDIGO LOCAL / SIN IA",
+    "font": "mono",
+    "size": 10,
+    "box": [
+      37,
+      445,
+      380,
+      30
+    ]
+  },
+  {
+    "slide": 5,
+    "text": "04 / RESPUESTA ESTRUCTURADA",
+    "font": "mono",
+    "size": 9,
+    "box": [
+      36,
+      25,
+      820,
+      20
+    ]
+  },
+  {
+    "slide": 5,
+    "text": "05 / 15",
+    "font": "mono",
+    "size": 9,
+    "box": [
+      866,
+      25,
+      58,
+      20
+    ]
+  },
+  {
+    "slide": 5,
+    "text": "USTA / COMPUTACIÓN EN LA NUBE / MARÍA JOSÉ · KEWIN · JUAN FELIPE · ANGELO",
+    "font": "mono",
+    "size": 7.5,
+    "box": [
+      36,
+      514,
+      780,
+      15
+    ]
+  },
+  {
+    "slide": 5,
+    "text": "UN CONTRATO ANTES DEL DIBUJO.",
+    "font": "display",
+    "size": 58,
+    "box": [
+      36,
+      66,
+      888,
+      100
+    ]
+  },
+  {
+    "slide": 5,
+    "text": "{ ESTRUCTURA }",
+    "font": "display",
+    "size": 53,
+    "box": [
+      56,
+      188,
+      380,
+      70
+    ]
+  },
+  {
+    "slide": 5,
+    "text": "01 / Tipos y límites de respuesta.\n02 / Categorías normalizadas.\n03 / Conexiones con extremos válidos.\n04 / Respaldo identificado si falla la IA.",
+    "font": "sans",
+    "size": 17,
+    "box": [
+      56,
+      280,
+      368,
+      145
+    ]
+  },
+  {
+    "slide": 5,
+    "text": "ESQUEMA RESUMIDO / PYDANTIC",
+    "font": "mono",
+    "size": 10,
+    "box": [
+      505,
+      185,
+      400,
+      25
+    ]
+  },
+  {
+    "slide": 5,
+    "text": "titulo: str\ncomponentes: list[Componente]\nconexiones: list[Conexion]\ndecisiones: list[Decision]\nriesgos: list[str]\npasos: list[str]",
+    "font": "mono",
+    "size": 16,
+    "box": [
+      505,
+      237,
+      395,
+      180
+    ]
+  },
+  {
+    "slide": 6,
+    "text": "05 / CASO FICTICIO — RESPUESTA REAL CONSERVADA",
+    "font": "mono",
+    "size": 9,
+    "box": [
+      36,
+      25,
+      820,
+      20
+    ]
+  },
+  {
+    "slide": 6,
+    "text": "06 / 15",
+    "font": "mono",
+    "size": 9,
+    "box": [
+      866,
+      25,
+      58,
+      20
+    ]
+  },
+  {
+    "slide": 6,
+    "text": "USTA / COMPUTACIÓN EN LA NUBE / MARÍA JOSÉ · KEWIN · JUAN FELIPE · ANGELO",
+    "font": "mono",
+    "size": 7.5,
+    "box": [
+      36,
+      514,
+      780,
+      15
+    ]
+  },
+  {
+    "slide": 6,
+    "text": "VENTAS / UN LOTE CADA NOCHE.",
+    "font": "display",
+    "size": 58,
+    "box": [
+      36,
+      66,
+      888,
+      100
+    ]
+  },
+  {
+    "slide": 6,
+    "text": "15",
+    "font": "display",
+    "size": 80.0,
+    "box": [
+      36,
+      190,
+      175,
+      90
+    ]
+  },
+  {
+    "slide": 6,
+    "text": "PUNTOS DE ATENCIÓN",
+    "font": "mono",
+    "size": 10,
+    "box": [
+      39,
+      284,
+      164,
+      35
+    ]
+  },
+  {
+    "slide": 6,
+    "text": "20",
+    "font": "display",
+    "size": 80.0,
+    "box": [
+      36,
+      334,
+      175,
+      90
+    ]
+  },
+  {
+    "slide": 6,
+    "text": "ANALISTAS / DÍA SIGUIENTE",
+    "font": "mono",
+    "size": 10,
+    "box": [
+      39,
+      429,
+      164,
+      35
+    ]
+  },
+  {
+    "slide": 7,
+    "text": "06 / VALOR AÑADIDO",
+    "font": "mono",
+    "size": 9,
+    "box": [
+      36,
+      25,
+      820,
+      20
+    ]
+  },
+  {
+    "slide": 7,
+    "text": "07 / 15",
+    "font": "mono",
+    "size": 9,
+    "box": [
+      866,
+      25,
+      58,
+      20
+    ]
+  },
+  {
+    "slide": 7,
+    "text": "USTA / COMPUTACIÓN EN LA NUBE / MARÍA JOSÉ · KEWIN · JUAN FELIPE · ANGELO",
+    "font": "mono",
+    "size": 7.5,
+    "box": [
+      36,
+      514,
+      780,
+      15
+    ]
+  },
+  {
+    "slide": 7,
+    "text": "DEL RESULTADO AL RAZONAMIENTO.",
+    "font": "display",
+    "size": 58,
+    "box": [
+      36,
+      66,
+      888,
+      100
+    ]
+  },
+  {
+    "slide": 7,
+    "text": "01",
+    "font": "display",
+    "size": 96.0,
+    "box": [
+      54,
+      179,
+      245,
+      108
+    ]
+  },
+  {
+    "slide": 7,
+    "text": "PONDERAR",
+    "font": "display",
+    "size": 42,
+    "box": [
+      54,
+      300,
+      245,
+      56
+    ]
+  },
+  {
+    "slide": 7,
+    "text": "Hacer explícitos los juicios\ny observar qué criterio\nsostiene la preferencia.",
+    "font": "sans",
+    "size": 17,
+    "box": [
+      54,
+      369,
+      245,
+      90
+    ]
+  },
+  {
+    "slide": 7,
+    "text": "02",
+    "font": "display",
+    "size": 96.0,
+    "box": [
+      356,
+      179,
+      245,
+      108
+    ]
+  },
+  {
+    "slide": 7,
+    "text": "RASTREAR",
+    "font": "display",
+    "size": 42,
+    "box": [
+      356,
+      300,
+      245,
+      56
+    ]
+  },
+  {
+    "slide": 7,
+    "text": "Seguir conexiones del grafo\nsin confundir una ruta\ncon una falla comprobada.",
+    "font": "sans",
+    "size": 17,
+    "box": [
+      356,
+      369,
+      245,
+      90
+    ]
+  },
+  {
+    "slide": 7,
+    "text": "03",
+    "font": "display",
+    "size": 96.0,
+    "box": [
+      658,
+      179,
+      245,
+      108
+    ]
+  },
+  {
+    "slide": 7,
+    "text": "VALIDAR",
+    "font": "display",
+    "size": 42,
+    "box": [
+      658,
+      300,
+      245,
+      56
+    ]
+  },
+  {
+    "slide": 7,
+    "text": "Transformar una brecha\nen una acción y una\nevidencia de aceptación.",
+    "font": "sans",
+    "size": 17,
+    "box": [
+      658,
+      369,
+      245,
+      90
+    ]
+  },
+  {
+    "slide": 8,
+    "text": "07 / LABORATORIO — DECIDIR",
+    "font": "mono",
+    "size": 9,
+    "box": [
+      36,
+      25,
+      820,
+      20
+    ]
+  },
+  {
+    "slide": 8,
+    "text": "08 / 15",
+    "font": "mono",
+    "size": 9,
+    "box": [
+      866,
+      25,
+      58,
+      20
+    ]
+  },
+  {
+    "slide": 8,
+    "text": "USTA / COMPUTACIÓN EN LA NUBE / MARÍA JOSÉ · KEWIN · JUAN FELIPE · ANGELO",
+    "font": "mono",
+    "size": 7.5,
+    "box": [
+      36,
+      514,
+      780,
+      15
+    ]
+  },
+  {
+    "slide": 8,
+    "text": "ELEGIR CON PESOS, NO POR INERCIA.",
+    "font": "display",
+    "size": 58,
+    "box": [
+      36,
+      66,
+      888,
+      100
+    ]
+  },
+  {
+    "slide": 8,
+    "text": "PUNTUACIÓN PONDERADA",
+    "font": "mono",
+    "size": 10,
+    "box": [
+      623,
+      191,
+      280,
+      30
+    ]
+  },
+  {
+    "slide": 8,
+    "text": "Σ (peso × juicio)\n────────────────\nΣ pesos",
+    "font": "mono",
+    "size": 18,
+    "box": [
+      623,
+      245,
+      280,
+      98
+    ]
+  },
+  {
+    "slide": 8,
+    "text": "Inicio neutral: empate.\nRetirar un criterio permite\nexaminar la sensibilidad.",
+    "font": "sans",
+    "size": 17,
+    "box": [
+      623,
+      375,
+      280,
+      75
+    ]
+  },
+  {
+    "slide": 8,
+    "text": "JUICIOS DEL EQUIPO / NO SON BENCHMARKS NI PRECIOS",
+    "font": "mono",
+    "size": 9,
+    "box": [
+      45,
+      462,
+      510,
+      20
+    ]
+  },
+  {
+    "slide": 9,
+    "text": "08 / LABORATORIO — EXAMINAR",
+    "font": "mono",
+    "size": 9,
+    "box": [
+      36,
+      25,
+      820,
+      20
+    ]
+  },
+  {
+    "slide": 9,
+    "text": "09 / 15",
+    "font": "mono",
+    "size": 9,
+    "box": [
+      866,
+      25,
+      58,
+      20
+    ]
+  },
+  {
+    "slide": 9,
+    "text": "USTA / COMPUTACIÓN EN LA NUBE / MARÍA JOSÉ · KEWIN · JUAN FELIPE · ANGELO",
+    "font": "mono",
+    "size": 7.5,
+    "box": [
+      36,
+      514,
+      780,
+      15
+    ]
+  },
+  {
+    "slide": 9,
+    "text": "ALCANCE, NO CERTEZA.",
+    "font": "display",
+    "size": 58,
+    "box": [
+      36,
+      66,
+      888,
+      100
+    ]
+  },
+  {
+    "slide": 9,
+    "text": "02",
+    "font": "display",
+    "size": 107.0,
+    "box": [
+      731,
+      178,
+      175,
+      120
+    ]
+  },
+  {
+    "slide": 9,
+    "text": "COMPONENTES\nALCANZABLES",
+    "font": "display",
+    "size": 27,
+    "box": [
+      731,
+      313,
+      175,
+      62
+    ]
+  },
+  {
+    "slide": 9,
+    "text": "Seguir las flechas\nno demuestra una\nfalla real.",
+    "font": "sans",
+    "size": 16,
+    "box": [
+      731,
+      392,
+      175,
+      64
+    ]
+  },
+  {
+    "slide": 10,
+    "text": "09 / LABORATORIO — VALIDAR",
+    "font": "mono",
+    "size": 9,
+    "box": [
+      36,
+      25,
+      820,
+      20
+    ]
+  },
+  {
+    "slide": 10,
+    "text": "10 / 15",
+    "font": "mono",
+    "size": 9,
+    "box": [
+      866,
+      25,
+      58,
+      20
+    ]
+  },
+  {
+    "slide": 10,
+    "text": "USTA / COMPUTACIÓN EN LA NUBE / MARÍA JOSÉ · KEWIN · JUAN FELIPE · ANGELO",
+    "font": "mono",
+    "size": 7.5,
+    "box": [
+      36,
+      514,
+      780,
+      15
+    ]
+  },
+  {
+    "slide": 10,
+    "text": "8/8",
+    "font": "display",
+    "size": 205,
+    "box": [
+      36,
+      92,
+      417,
+      210
+    ]
+  },
+  {
+    "slide": 10,
+    "text": "PRESENCIA.\nNO CERTIFICACIÓN.",
+    "font": "display",
+    "size": 53,
+    "box": [
+      40,
+      325,
+      420,
+      116
+    ]
+  },
+  {
+    "slide": 10,
+    "text": "IAM",
+    "font": "display",
+    "size": 33,
+    "box": [
+      526,
+      104,
+      160,
+      37
+    ]
+  },
+  {
+    "slide": 10,
+    "text": "Probar acceso denegado\ncon una identidad no autorizada.",
+    "font": "sans",
+    "size": 17,
+    "box": [
+      526,
+      146,
+      374,
+      48
+    ]
+  },
+  {
+    "slide": 10,
+    "text": "DATOS",
+    "font": "display",
+    "size": 33,
+    "box": [
+      526,
+      232,
+      160,
+      37
+    ]
+  },
+  {
+    "slide": 10,
+    "text": "Restaurar una copia\ny medir la recuperación.",
+    "font": "sans",
+    "size": 17,
+    "box": [
+      526,
+      274,
+      374,
+      48
+    ]
+  },
+  {
+    "slide": 10,
+    "text": "OPERACIÓN",
+    "font": "display",
+    "size": 33,
+    "box": [
+      526,
+      360,
+      160,
+      37
+    ]
+  },
+  {
+    "slide": 10,
+    "text": "Provocar un error controlado\ny observar una alerta útil.",
+    "font": "sans",
+    "size": 17,
+    "box": [
+      526,
+      402,
+      374,
+      48
+    ]
+  },
+  {
+    "slide": 10,
+    "text": "EJEMPLOS DE CRITERIOS DE ACEPTACIÓN / NO SON PRUEBAS EJECUTADAS",
+    "font": "mono",
+    "size": 9,
+    "box": [
+      40,
+      461,
+      860,
+      20
+    ]
+  },
+  {
+    "slide": 11,
+    "text": "10 / PORTABILIDAD DE LA DECISIÓN",
+    "font": "mono",
+    "size": 9,
+    "box": [
+      36,
+      25,
+      820,
+      20
+    ]
+  },
+  {
+    "slide": 11,
+    "text": "11 / 15",
+    "font": "mono",
+    "size": 9,
+    "box": [
+      866,
+      25,
+      58,
+      20
+    ]
+  },
+  {
+    "slide": 11,
+    "text": "USTA / COMPUTACIÓN EN LA NUBE / MARÍA JOSÉ · KEWIN · JUAN FELIPE · ANGELO",
+    "font": "mono",
+    "size": 7.5,
+    "box": [
+      36,
+      514,
+      780,
+      15
+    ]
+  },
+  {
+    "slide": 11,
+    "text": "UNA DECISIÓN\nQUE PUEDE\nREVISARSE.",
+    "font": "display",
+    "size": 81,
+    "box": [
+      36,
+      94,
+      493,
+      240
+    ]
+  },
+  {
+    "slide": 11,
+    "text": "Pesos, supuestos, rutas y evidencias\nquedan en un expediente descargable.\nLa conversación privada no se exporta.",
+    "font": "sans",
+    "size": 20,
+    "box": [
+      40,
+      369,
+      450,
+      80
+    ]
+  },
+  {
+    "slide": 11,
+    "text": "DOSSIER / 05 ARCHIVOS",
+    "font": "display",
+    "size": 23,
+    "box": [
+      599,
+      96,
+      308,
+      30
+    ]
+  },
+  {
+    "slide": 11,
+    "text": "MD",
+    "font": "mono",
+    "size": 11,
+    "box": [
+      600,
+      160,
+      60,
+      24
+    ]
+  },
+  {
+    "slide": 11,
+    "text": "Informe de decisiones",
+    "font": "sans",
+    "size": 16,
+    "box": [
+      667,
+      160,
+      240,
+      28
+    ]
+  },
+  {
+    "slide": 11,
+    "text": "JSON",
+    "font": "mono",
+    "size": 11,
+    "box": [
+      600,
+      203,
+      60,
+      24
+    ]
+  },
+  {
+    "slide": 11,
+    "text": "Juicios y resultados",
+    "font": "sans",
+    "size": 16,
+    "box": [
+      667,
+      203,
+      240,
+      28
+    ]
+  },
+  {
+    "slide": 11,
+    "text": "CSV",
+    "font": "mono",
+    "size": 11,
+    "box": [
+      600,
+      246,
+      60,
+      24
+    ]
+  },
+  {
+    "slide": 11,
+    "text": "Plan de validación",
+    "font": "sans",
+    "size": 16,
+    "box": [
+      667,
+      246,
+      240,
+      28
+    ]
+  },
+  {
+    "slide": 11,
+    "text": "CSV",
+    "font": "mono",
+    "size": 11,
+    "box": [
+      600,
+      289,
+      60,
+      24
+    ]
+  },
+  {
+    "slide": 11,
+    "text": "Alcance por conexiones",
+    "font": "sans",
+    "size": 16,
+    "box": [
+      667,
+      289,
+      240,
+      28
+    ]
+  },
+  {
+    "slide": 11,
+    "text": "PNG",
+    "font": "mono",
+    "size": 11,
+    "box": [
+      600,
+      332,
+      60,
+      24
+    ]
+  },
+  {
+    "slide": 11,
+    "text": "Diagrama de arquitectura",
+    "font": "sans",
+    "size": 16,
+    "box": [
+      667,
+      332,
+      240,
+      28
+    ]
+  },
+  {
+    "slide": 12,
+    "text": "11 / OPERACIÓN — GITHUB + DOCKER + RENDER",
+    "font": "mono",
+    "size": 9,
+    "box": [
+      36,
+      25,
+      820,
+      20
+    ]
+  },
+  {
+    "slide": 12,
+    "text": "12 / 15",
+    "font": "mono",
+    "size": 9,
+    "box": [
+      866,
+      25,
+      58,
+      20
+    ]
+  },
+  {
+    "slide": 12,
+    "text": "USTA / COMPUTACIÓN EN LA NUBE / MARÍA JOSÉ · KEWIN · JUAN FELIPE · ANGELO",
+    "font": "mono",
+    "size": 7.5,
+    "box": [
+      36,
+      514,
+      780,
+      15
+    ]
+  },
+  {
+    "slide": 12,
+    "text": "DEL COMMIT A UNA URL PÚBLICA.",
+    "font": "display",
+    "size": 58,
+    "box": [
+      36,
+      66,
+      888,
+      100
+    ]
+  },
+  {
+    "slide": 12,
+    "text": "GITHUB",
+    "font": "display",
+    "size": 36,
+    "box": [
+      53,
+      255,
+      168,
+      45
+    ]
+  },
+  {
+    "slide": 12,
+    "text": "RAMA / main",
+    "font": "mono",
+    "size": 11,
+    "box": [
+      53,
+      310,
+      168,
+      22
+    ]
+  },
+  {
+    "slide": 12,
+    "text": "ACTIONS",
+    "font": "display",
+    "size": 34,
+    "box": [
+      367,
+      175,
+      194,
+      40
+    ]
+  },
+  {
+    "slide": 12,
+    "text": "PRUEBAS + BUILD",
+    "font": "mono",
+    "size": 10,
+    "box": [
+      367,
+      225,
+      194,
+      25
+    ]
+  },
+  {
+    "slide": 12,
+    "text": "DOCKER / RENDER",
+    "font": "display",
+    "size": 17.5,
+    "box": [
+      367,
+      356,
+      194,
+      40
+    ]
+  },
+  {
+    "slide": 12,
+    "text": "AUTO-DEPLOY",
+    "font": "mono",
+    "size": 10,
+    "box": [
+      367,
+      405,
+      194,
+      24
+    ]
+  },
+  {
+    "slide": 12,
+    "text": "APLICACIÓN",
+    "font": "display",
+    "size": 34,
+    "box": [
+      708,
+      355,
+      198,
+      40
+    ]
+  },
+  {
+    "slide": 12,
+    "text": "FREE / URL PÚBLICA",
+    "font": "mono",
+    "size": 10,
+    "box": [
+      708,
+      405,
+      198,
+      24
+    ]
+  },
+  {
+    "slide": 12,
+    "text": "CI y despliegue se disparan\npor commit. Este servicio\nno espera el resultado de CI.",
+    "font": "sans",
+    "size": 13,
+    "box": [
+      36,
+      379,
+      236,
+      81
+    ]
+  },
+  {
+    "slide": 12,
+    "text": "CLAVE EN ENTORNO / USUARIO SIN PRIVILEGIOS / COLAB INDEPENDIENTE",
+    "font": "mono",
+    "size": 8.5,
+    "box": [
+      349,
+      284,
+      544,
+      25
+    ]
+  },
+  {
+    "slide": 13,
+    "text": "12 / DEMOSTRACIÓN REPRODUCIBLE",
+    "font": "mono",
+    "size": 9,
+    "box": [
+      36,
+      25,
+      820,
+      20
+    ]
+  },
+  {
+    "slide": 13,
+    "text": "13 / 15",
+    "font": "mono",
+    "size": 9,
+    "box": [
+      866,
+      25,
+      58,
+      20
+    ]
+  },
+  {
+    "slide": 13,
+    "text": "USTA / COMPUTACIÓN EN LA NUBE / MARÍA JOSÉ · KEWIN · JUAN FELIPE · ANGELO",
+    "font": "mono",
+    "size": 7.5,
+    "box": [
+      36,
+      514,
+      780,
+      15
+    ]
+  },
+  {
+    "slide": 13,
+    "text": "UN RECORRIDO SIN CONSUMIR IA.",
+    "font": "display",
+    "size": 58,
+    "box": [
+      36,
+      66,
+      888,
+      100
+    ]
+  },
+  {
+    "slide": 13,
+    "text": "01",
+    "font": "display",
+    "size": 34,
+    "box": [
+      40,
+      175,
+      54,
+      44
+    ]
+  },
+  {
+    "slide": 13,
+    "text": "CARGAR",
+    "font": "display",
+    "size": 33,
+    "box": [
+      116,
+      175,
+      223,
+      44
+    ]
+  },
+  {
+    "slide": 13,
+    "text": "Referencia Web o API con contenedores.",
+    "font": "sans",
+    "size": 19,
+    "box": [
+      366,
+      183,
+      542,
+      36
+    ]
+  },
+  {
+    "slide": 13,
+    "text": "02",
+    "font": "display",
+    "size": 34,
+    "box": [
+      40,
+      247,
+      54,
+      44
+    ]
+  },
+  {
+    "slide": 13,
+    "text": "PONDERAR",
+    "font": "display",
+    "size": 33,
+    "box": [
+      116,
+      247,
+      223,
+      44
+    ]
+  },
+  {
+    "slide": 13,
+    "text": "Calcular la matriz neutral: empate.",
+    "font": "sans",
+    "size": 19,
+    "box": [
+      366,
+      255,
+      542,
+      36
+    ]
+  },
+  {
+    "slide": 13,
+    "text": "03",
+    "font": "display",
+    "size": 34,
+    "box": [
+      40,
+      319,
+      54,
+      44
+    ]
+  },
+  {
+    "slide": 13,
+    "text": "EXAMINAR",
+    "font": "display",
+    "size": 33,
+    "box": [
+      116,
+      319,
+      223,
+      44
+    ]
+  },
+  {
+    "slide": 13,
+    "text": "Seleccionar API: dos nodos alcanzables.",
+    "font": "sans",
+    "size": 19,
+    "box": [
+      366,
+      327,
+      542,
+      36
+    ]
+  },
+  {
+    "slide": 13,
+    "text": "04",
+    "font": "display",
+    "size": 34,
+    "box": [
+      40,
+      391,
+      54,
+      44
+    ]
+  },
+  {
+    "slide": 13,
+    "text": "CONSERVAR",
+    "font": "display",
+    "size": 33,
+    "box": [
+      116,
+      391,
+      223,
+      44
+    ]
+  },
+  {
+    "slide": 13,
+    "text": "Abrir el plan y descargar el dossier.",
+    "font": "sans",
+    "size": 19,
+    "box": [
+      366,
+      399,
+      542,
+      36
+    ]
+  },
+  {
+    "slide": 14,
+    "text": "13 / ALCANCE Y ENTREGA",
+    "font": "mono",
+    "size": 9,
+    "box": [
+      36,
+      25,
+      820,
+      20
+    ]
+  },
+  {
+    "slide": 14,
+    "text": "14 / 15",
+    "font": "mono",
+    "size": 9,
+    "box": [
+      866,
+      25,
+      58,
+      20
+    ]
+  },
+  {
+    "slide": 14,
+    "text": "USTA / COMPUTACIÓN EN LA NUBE / MARÍA JOSÉ · KEWIN · JUAN FELIPE · ANGELO",
+    "font": "mono",
+    "size": 7.5,
+    "box": [
+      36,
+      514,
+      780,
+      15
+    ]
+  },
+  {
+    "slide": 14,
+    "text": "CONSTRUIDO.\nPROBADO.\nPOR DEFENDER.",
+    "font": "display",
+    "size": 79,
+    "box": [
+      36,
+      83,
+      495,
+      254
+    ]
+  },
+  {
+    "slide": 14,
+    "text": "52 pruebas de código, análisis determinista\ny una identidad visual coherente.\nNo equivalen a una auditoría de la nube.",
+    "font": "sans",
+    "size": 20,
+    "box": [
+      40,
+      370,
+      460,
+      82
+    ]
+  },
+  {
+    "slide": 14,
+    "text": "ENTREGADO",
+    "font": "display",
+    "size": 30,
+    "box": [
+      580,
+      89,
+      340,
+      39
+    ]
+  },
+  {
+    "slide": 14,
+    "text": "App, dossier, presentación,\nguion y evidencias.",
+    "font": "sans",
+    "size": 16,
+    "box": [
+      580,
+      136,
+      338,
+      61
+    ]
+  },
+  {
+    "slide": 14,
+    "text": "POR COMPLETAR",
+    "font": "display",
+    "size": 30,
+    "box": [
+      580,
+      213,
+      340,
+      39
+    ]
+  },
+  {
+    "slide": 14,
+    "text": "Colab propio, captura Free,\nvideo y entrega en Moodle.",
+    "font": "sans",
+    "size": 16,
+    "box": [
+      580,
+      260,
+      338,
+      61
+    ]
+  },
+  {
+    "slide": 14,
+    "text": "LÍMITES",
+    "font": "display",
+    "size": 30,
+    "box": [
+      580,
+      337,
+      340,
+      39
+    ]
+  },
+  {
+    "slide": 14,
+    "text": "Juicios subjetivos, rutas conceptuales\ny datos del caso ficticios.",
+    "font": "sans",
+    "size": 16,
+    "box": [
+      580,
+      384,
+      338,
+      61
+    ]
+  },
+  {
+    "slide": 14,
+    "text": "BASE: MANUAL 08 / I. D. LADINO VEGA · REFERENCIA VISUAL: SL/24, BEHANCE · FUENTES: OFL",
+    "font": "mono",
+    "size": 7.8,
+    "box": [
+      40,
+      470,
+      884,
+      18
+    ]
+  },
+  {
+    "slide": 15,
+    "text": "14 / EL CRITERIO ES DEL EQUIPO",
+    "font": "mono",
+    "size": 9,
+    "box": [
+      36,
+      25,
+      820,
+      20
+    ]
+  },
+  {
+    "slide": 15,
+    "text": "15 / 15",
+    "font": "mono",
+    "size": 9,
+    "box": [
+      866,
+      25,
+      58,
+      20
+    ]
+  },
+  {
+    "slide": 15,
+    "text": "USTA / COMPUTACIÓN EN LA NUBE / MARÍA JOSÉ · KEWIN · JUAN FELIPE · ANGELO",
+    "font": "mono",
+    "size": 7.5,
+    "box": [
+      36,
+      514,
+      780,
+      15
+    ]
+  },
+  {
+    "slide": 15,
+    "text": "EL CRITERIO\nES DEL EQUIPO.",
+    "font": "display",
+    "size": 100,
+    "box": [
+      36,
+      104,
+      660,
+      240
+    ]
+  },
+  {
+    "slide": 15,
+    "text": "Proponer. Comparar. Cuestionar.\n¿Qué evidencia demuestra la decisión?",
+    "font": "sans",
+    "size": 25,
+    "box": [
+      40,
+      389,
+      600,
+      67
+    ]
+  },
+  {
+    "slide": 15,
+    "text": "ABRIR APLICACIÓN",
+    "font": "mono",
+    "size": 13,
+    "box": [
+      737,
+      338,
+      174,
+      37
+    ]
+  },
+  {
+    "slide": 15,
+    "text": "arquitecto-nube.\nonrender.com",
+    "font": "mono",
+    "size": 12,
+    "box": [
+      723,
+      409,
+      201,
+      46
+    ]
+  }
+]

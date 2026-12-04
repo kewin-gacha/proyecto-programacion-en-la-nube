@@ -1,5 +1,6 @@
 """Regenerar el laboratorio autocontenido a partir de los archivos actuales."""
 import json
+import base64, io, zipfile
 from pathlib import Path
 
 raiz=Path(__file__).resolve().parents[1]
@@ -56,10 +57,19 @@ carpeta = Path('/content/arquitecto-nube')
 carpeta.mkdir(exist_ok=True)
 print('Carpeta preparada:', carpeta)
 ''')
-for nombre in ['gemini_cliente.py','esquemas.py','catalogo.py','reglas.py','dibujo.py','entregables.py','arquitecto.py','estilo.css','app.py']:
+# Fuentes y licencias dentro del cuaderno: no dependen de una descarga externa.
+buffer = io.BytesIO()
+with zipfile.ZipFile(buffer, 'w', zipfile.ZIP_DEFLATED) as z:
+    for fuente in sorted((raiz/'assets/fonts').iterdir()):
+        if fuente.suffix in ('.ttf', '.txt'):
+            z.write(fuente, str(fuente.relative_to(raiz)))
+payload = base64.b64encode(buffer.getvalue()).decode()
+agregar('markdown', '### Identidad ARQ / NUBE y ampliaciones del equipo\nSe incluyen fuentes con licencia OFL y módulos del Laboratorio de decisiones. Son ampliaciones sobre el material docente; no llaman a Gemini.')
+agregar('code', "import base64, io, zipfile\ncontenido = base64.b64decode(" + repr(payload) + ")\nwith zipfile.ZipFile(io.BytesIO(contenido)) as z:\n    for nombre in z.namelist():\n        destino = carpeta / nombre\n        destino.parent.mkdir(parents=True, exist_ok=True)\n        destino.write_bytes(z.read(nombre))\nprint('Fuentes OFL preparadas para la interfaz y los diagramas.')\n")
+for nombre in ['gemini_cliente.py','esquemas.py','catalogo.py','reglas.py','dibujo.py','entregables.py','decisiones.py','laboratorio.py','arquitecto.py','estilo.css','app.py']:
     agregar('markdown',f'### Crear `{nombre}`\nCódigo de esta versión del equipo; se debe conservar completo.')
     agregar('code',f'%%writefile /content/arquitecto-nube/{nombre}\n'+(raiz/nombre).read_text()+'\n')
-agregar('markdown','### Paso 15 · verificar archivos\nResultado esperado: los ocho módulos Python compilan. No usa API.')
+agregar('markdown','### Paso 15 · verificar archivos\nResultado esperado: los diez módulos Python compilan. No usa API.')
 agregar('code', '''import py_compile, sys
 for archivo in carpeta.glob('*.py'):
     py_compile.compile(str(archivo), doraise=True)
@@ -86,8 +96,9 @@ for nombre in ['requirements.txt','Dockerfile','.dockerignore','.gitignore','ren
 agregar('code', '''import zipfile
 from google.colab import files
 nombres = ['app.py','arquitecto.py','gemini_cliente.py','esquemas.py','catalogo.py','reglas.py',
-           'dibujo.py','entregables.py','estilo.css','requirements.txt','Dockerfile','.dockerignore',
+           'dibujo.py','entregables.py','decisiones.py','laboratorio.py','estilo.css','requirements.txt','Dockerfile','.dockerignore',
            '.gitignore','render.yaml','.env.example']
+nombres += [str(p.relative_to(carpeta)) for p in (carpeta/'assets/fonts').glob('*') if p.is_file()]
 assert all((carpeta/n).is_file() for n in nombres)
 paquete = Path('/content/arquitecto-nube-equipo.zip')
 with zipfile.ZipFile(paquete,'w',zipfile.ZIP_DEFLATED) as z:

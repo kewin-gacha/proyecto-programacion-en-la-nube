@@ -17,3 +17,13 @@ jobs:
       - run: pip install -r requirements-dev.txt
       - run: python -m pytest -q
       - run: docker build -t arquitecto-nube .
+      - name: Comprobar arranque del contenedor
+        run: |
+          docker run -d --name arq-ci --memory=512m -p 7860:7860 arquitecto-nube
+          python scripts/verificar_contenedor.py
+          docker exec arq-ci python -c "from pathlib import Path; import os; assert os.getuid() == 10001; assert len(list(Path('/app/assets/fonts').glob('*.ttf'))) == 3"
+      - name: Registros y limpieza
+        if: always()
+        run: |
+          docker logs --tail 30 arq-ci || true
+          docker rm -f arq-ci || true

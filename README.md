@@ -9,7 +9,7 @@ Aplicación académica que convierte la descripción de un proyecto de datos o I
 **Repositorio:** https://github.com/kewin-gacha/proyecto-programacion-en-la-nube  
 **Operación y evidencias:** [PUBLICACION.md](docs/PUBLICACION.md).
 
-![Interfaz de la aplicación](docs/evidencias/01-inicio.png)
+![Interfaz ARQ / NUBE](docs/evidencias/arq02/01-inicio.png)
 
 ## Ejecutar
 
@@ -27,6 +27,17 @@ python app.py
 Abra `http://localhost:7860`. La aplicación no carga archivos `.env` automáticamente: `.env.example` documenta la configuración. Para llamadas reales, configure `GEMINI_API_KEY` como variable del proceso, secreto de Colab o variable secreta de Render. No pegue claves en el código, terminales compartidos o capturas.
 
 En Google Colab, abra [Laboratorio_Arquitecto_Equipo.ipynb](Laboratorio_Arquitecto_Equipo.ipynb), guarde una copia en Drive y ejecute las celdas individualmente en orden. El cuaderno contiene el código completo de esta versión.
+
+## ARQ / NUBE — Expediente 02
+
+La versión 2.0 incorpora una identidad editorial industrial inspirada en la referencia SL/24 aportada por el equipo. Conserva los requisitos del laboratorio y añade un **Laboratorio de decisiones**: matriz ponderada con sensibilidad, alcance por conexiones y plan de validación con evidencia de aceptación. Son cálculos locales, sin consumo de Gemini. Las valoraciones no son benchmarks y las rutas no prueban fallas reales.
+
+- [Presentación PPTX editable](docs/entrega/arq02/Presentacion_ARQ_NUBE.pptx) y [PDF para proyectar](docs/entrega/arq02/Presentacion_ARQ_NUBE.pdf).
+- [Guion para los cuatro integrantes](docs/entrega/arq02/Guion_ARQ_NUBE.md), también en [DOCX](docs/entrega/arq02/Guion_ARQ_NUBE.docx).
+- [Guía visual y licencias](docs/GUIA_VISUAL_ARQ02.md) y [detalle del valor agregado](docs/VALOR_AGREGADO_ARQ02.md).
+- Las fuentes TTF originales se incluyen con licencias OFL en `assets/fonts`. El PDF no requiere instalarlas; PowerPoint puede sustituirlas si no están disponibles.
+
+Para regenerar la presentación y el guion en un entorno de diseño: instalar `requirements-design.txt`, ejecutar `python scripts/crear_recursos_arq02.py`, `python scripts/crear_presentacion_arq02.py` y `python scripts/crear_guion_arq02.py`. No se necesitan esas dependencias para servir la aplicación.
 
 ## Qué incluye
 
@@ -83,6 +94,7 @@ El estado preciso de las pruebas y de los pasos externos está en [VALIDACION.md
 | `reglas.py` | Normalización, saneamiento, tablas y verificaciones sin IA |
 | `dibujo.py` | PNG y disposición del grafo, incluidos ciclos |
 | `entregables.py` | Exportación del expediente |
+| `decisiones.py`, `laboratorio.py` | Matriz, sensibilidad, alcance del grafo, plan y dossier de decisiones |
 
 ## Alcance, atribución y entrega
 

@@ -280,7 +280,7 @@ def pestana_disenar(estado):
     nube.change(cambiar_nube, inputs=[estado, nube], outputs=salidas)
     with gr.Row():
         exportar = gr.Button("Descargar expediente del diseño", variant="secondary")
-        archivo = gr.File(label="Informe, JSON, diagrama, tablas y notebook", interactive=False)
+        archivo = gr.File(label="Informe, JSON, diagrama, tablas y notebook", interactive=False, height=90)
     exportar.click(entregables.exportar, inputs=[estado, nube], outputs=archivo)
 
 
@@ -301,7 +301,7 @@ def pestana_plantillas(estado):
     usar.click(seleccionar, inputs=nombre, outputs=[estado, aviso])
     with gr.Row():
         descargar = gr.Button("Descargar expediente de la plantilla")
-        archivo = gr.File(label="Expediente de referencia", interactive=False)
+        archivo = gr.File(label="Expediente de referencia", interactive=False, height=90)
     def exportar_plantilla(nombre, nube):
         componentes, flechas = reglas.leer_plantilla(nombre)
         return entregables.exportar(_nuevo_diseno(nombre, componentes, flechas, PLANTILLAS[nombre]["descripcion"]), nube)

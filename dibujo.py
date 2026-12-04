@@ -13,7 +13,16 @@ from functools import wraps
 import matplotlib
 matplotlib.use("Agg")                 # dibuja sin pantalla (servidor)
 import matplotlib.pyplot as plt
-from matplotlib.patches import FancyBboxPatch, Patch
+from matplotlib.patches import Rectangle, FancyArrowPatch
+from matplotlib import font_manager
+from pathlib import Path
+import math
+
+for _archivo in (Path(__file__).parent / "assets/fonts").glob("*.ttf"):
+    font_manager.fontManager.addfont(str(_archivo))
+_TITULO = "Barlow Condensed" if (Path(__file__).parent/"assets/fonts/BarlowCondensed-Bold.ttf").exists() else "DejaVu Sans"
+_MONO = "IBM Plex Mono" if (Path(__file__).parent/"assets/fonts/IBMPlexMono-Regular.ttf").exists() else "DejaVu Sans Mono"
+_PAPEL, _NEGRO, _NARANJA = "#f0eee7", "#111111", "#ff5b05"
 
 from catalogo import CAPAS, CATEGORIAS
 from reglas import nombre_servicio
@@ -77,84 +86,100 @@ def _niveles(nombres, flechas):
 
 
 @_serializar
-def diagrama_arquitectura(titulo, componentes, flechas, nube="Google Cloud"):
-    """
-    Dibuja la arquitectura de izquierda a derecha. Cada caja lleva el nombre del componente y,
-    debajo, el servicio de la nube elegida. El color indica la capa (cómputo, datos, IA…).
-    """
+def diagrama_arquitectura(titulo, componentes, flechas, nube="Google Cloud", resaltados=None):
+    """Plano técnico numerado. Los flujos se detallan fuera de las cajas para evitar solapamientos."""
     if not componentes:
         raise ValueError("El diagrama necesita al menos un componente.")
+    resaltados = set(resaltados or [])
     nombres = [c["nombre"] for c in componentes]
-    categoria = {c["nombre"]: c["categoria"] for c in componentes}
-    nivel = _niveles(nombres, flechas)
+    categorias = {c["nombre"]:c["categoria"] for c in componentes}
+    niveles = _niveles(nombres, flechas)
     columnas = {}
-    for n in nombres:
-        columnas.setdefault(nivel[n], []).append(n)
-    ancho, alto = 2.9, 1.15
-    paso_x, paso_y = 4.4, alto + 0.7
-    filas = max(len(v) for v in columnas.values())
+    for nombre in nombres:
+        columnas.setdefault(niveles[nombre],[]).append(nombre)
+    orden = {nivel:i for i,nivel in enumerate(sorted(columnas))}
+    filas = max(map(len,columnas.values()))
+    ancho, alto, paso_x, paso_y = 3.0, 1.28, 4.5, 2.0
     posicion = {}
-    for col, grupo in columnas.items():
-        desfase = (filas - len(grupo)) * paso_y / 2           # centra las columnas cortas
-        for fila, n in enumerate(grupo):
-            posicion[n] = (col * paso_x, -(fila * paso_y) - desfase)
-
-    fig, ax = plt.subplots(figsize=(max(len(columnas) * 3.6, 8), filas * 1.5 + 2.0))
-    for n in nombres:
-        x, y = posicion[n]
-        capa = CATEGORIAS[categoria[n]]["capa"]
-        ax.add_patch(FancyBboxPatch((x, y - alto / 2), ancho, alto, boxstyle="round,pad=0.02,rounding_size=0.12",
-                                    fc=CAPAS[capa], ec="white", lw=1.5))
-        ax.text(x + ancho / 2, y + 0.2, "\n".join(textwrap.wrap(n, 20)[:2]), ha="center", va="center",
-                color="white", fontsize=9.5, fontweight="bold")
-        if categoria[n] != "Externo":
-            servicio = "\n".join(textwrap.wrap(nombre_servicio(categoria[n], nube, corto=True), 26)[:2])
-            ax.text(x + ancho / 2, y - 0.3, servicio, ha="center", va="center", color="white", fontsize=7.8,
-                    style="italic")
-    for origen, destino, accion in flechas:
-        (x1, y1), (x2, y2) = posicion[origen], posicion[destino]
-        if x2 > x1:                                     # flecha hacia la derecha
-            inicio, fin, curva = (x1 + ancho, y1), (x2, y2), 0.0
-        elif x2 < x1:                                   # flecha de regreso (hacia la izquierda)
-            inicio, fin, curva = (x1, y1), (x2 + ancho, y2), 0.25
-        else:                                           # misma columna: flecha curva por el lado
-            inicio, fin, curva = (x1 + ancho, y1), (x2 + ancho, y2), -0.5
-        ax.annotate("", xy=fin, xytext=inicio,
-                    arrowprops=dict(arrowstyle="-|>", color="#637c87", lw=1.5,
-                                    connectionstyle=f"arc3,rad={curva}"))
-        if accion:
-            ax.text((inicio[0] + fin[0]) / 2, (inicio[1] + fin[1]) / 2 + 0.1,
-                    textwrap.shorten(accion, 22, placeholder="…"), ha="center", va="bottom", fontsize=7.5,
-                    color="#355365", bbox=dict(boxstyle="round,pad=0.15", fc="white", ec="none", alpha=0.9))
-    xs = [p[0] for p in posicion.values()]
-    ys = [p[1] for p in posicion.values()]
-    ax.set_xlim(min(xs) - 0.4, max(xs) + ancho + 0.9)
-    ax.set_ylim(min(ys) - alto, max(ys) + alto + 0.5)
-    capas = [c for c in CAPAS if c in {CATEGORIAS[categoria[n]]["capa"] for n in nombres}]
-    ax.legend(handles=[Patch(color=CAPAS[c], label=c) for c in capas], loc="upper center",
-              bbox_to_anchor=(0.5, 0.0), ncol=len(capas), frameon=False, fontsize=8.5)
-    ax.set_title(f"{textwrap.shorten(titulo, 70, placeholder='…')} · {nube}", fontsize=12, fontweight="bold",
-                 loc="left")
-    ax.axis("off")
+    for nivel, grupo in columnas.items():
+        for fila,nombre in enumerate(grupo):
+            posicion[nombre]=(orden[nivel]*paso_x,-fila*paso_y-(filas-len(grupo))*paso_y/2)
+    flujos = max(math.ceil(len(flechas)/2),1)
+    fig = plt.figure(figsize=(max(len(columnas)*3.5,10),max(filas*1.6+3.5+flujos*.2,6)))
+    fig.patch.set_facecolor(_PAPEL)
+    ax = fig.add_axes([.04,.29,.92,.49]);ax.set_facecolor(_PAPEL)
+    fig.text(.04,.95,'ARQ / NUBE     —     PLANO DE ARQUITECTURA',fontfamily=_MONO,fontsize=9,color=_NEGRO)
+    fig.text(.96,.95,nube.upper(),ha='right',fontfamily=_MONO,fontsize=9,color=_NEGRO)
+    fig.text(.04,.86,textwrap.shorten(titulo,80,placeholder='…'),fontfamily=_TITULO,fontsize=21,fontweight='bold',color=_NEGRO)
+    for i,nombre in enumerate(nombres,1):
+        x,y=posicion[nombre];resaltado=nombre in resaltados
+        ax.add_patch(Rectangle((x,y-alto/2),ancho,alto,facecolor=_NEGRO,edgecolor=_NARANJA if resaltado else '#77746e',lw=2.5 if resaltado else .8,zorder=3))
+        ax.add_patch(Rectangle((x,y+alto/2-.22),.45,.22,facecolor=_NARANJA,edgecolor='none',zorder=4))
+        ax.text(x+.225,y+alto/2-.11,f'{i:02}',fontfamily=_MONO,fontsize=6.5,ha='center',va='center',color=_NEGRO,zorder=5)
+        ax.text(x+.16,y+.12,'\n'.join(textwrap.wrap(nombre,24)[:2]),fontfamily=_TITULO,fontweight='bold',fontsize=11.5,color='white',va='center',zorder=5)
+        servicio = nombre_servicio(categorias[nombre],nube,corto=True) if categorias[nombre]!='Externo' else 'FUERA DE LA NUBE'
+        ax.text(x+.16,y-.39,textwrap.shorten(servicio,32,placeholder='…'),fontfamily=_MONO,fontsize=6.7,color='#c8c5bd',va='center',zorder=5)
+    minimo_y=min(y for x,y in posicion.values());maximo_y=max(y for x,y in posicion.values())
+    rail_min=minimo_y-1.5
+    for i,(origen,destino,accion) in enumerate(flechas,1):
+        x1,y1=posicion[origen];x2,y2=posicion[destino]
+        if x2>x1 and x2-x1 < paso_x*1.5:
+            medio=x1+ancho+.35+(i%3)*.25
+            puntos=[(x1+ancho,y1),(medio,y1),(medio,y2),(x2,y2)]
+            etiqueta=(medio,(y1+y2)/2)
+        elif x1==x2:
+            medio=x1+ancho+.4+(i%3)*.25
+            puntos=[(x1+ancho,y1),(medio,y1),(medio,y2),(x2+ancho,y2)]
+            etiqueta=(medio,(y1+y2)/2)
+        else:
+            rail=minimo_y-1.1-(i%3)*.35;rail_min=min(rail_min,rail)
+            puntos=[(x1+ancho/2,y1-alto/2),(x1+ancho/2,rail),(x2+ancho/2,rail),(x2+ancho/2,y2-alto/2)]
+            etiqueta=((x1+x2+ancho)/2,rail)
+        color=_NARANJA if origen in resaltados and destino in resaltados else '#716c63'
+        ax.plot([p[0] for p in puntos],[p[1] for p in puntos],color=color,lw=1.2,zorder=1)
+        ax.add_patch(FancyArrowPatch(puntos[-2],puntos[-1],arrowstyle='-|>',mutation_scale=10,color=color,lw=1.2,zorder=2))
+        ax.text(*etiqueta,f'R{i:02}',fontsize=6.5,fontfamily=_MONO,ha='center',va='center',color=_NEGRO,
+                bbox=dict(facecolor=_PAPEL,edgecolor=color,pad=1.5),zorder=6)
+    ax.set_xlim(-.3,max(x for x,y in posicion.values())+ancho+1.25)
+    ax.set_ylim(rail_min-.2,maximo_y+alto);ax.axis('off')
+    fig.text(.04,.24,'MANIFIESTO DE FLUJOS / '+str(len(flechas)).zfill(2),fontfamily=_MONO,fontsize=8,color=_NEGRO)
+    for i,(o,d,a) in enumerate(flechas):
+        col=i%2;fila=i//2
+        texto=f'R{i+1:02}  {o} → {d} / {a}'
+        fig.text(.04+col*.48,.205-fila*.026,textwrap.shorten(texto,85,placeholder='…'),fontfamily=_MONO,fontsize=6.2,color=_NEGRO)
+    fig.text(.04,.025,'CONEXIONES CONCEPTUALES / NO ACREDITA RECURSOS DESPLEGADOS',fontfamily=_MONO,fontsize=7,color='#56524c')
     return _guardar(fig)
 
 
 @_serializar
 def grafico_practicas(revision):
-    """Barra por pilar con las prácticas que se cumplen (verde) y las que faltan (rojo)."""
-    pilares = list(dict.fromkeys(r["pilar"] for r in revision))
-    cumple = [sum(r["cumple"] for r in revision if r["pilar"] == p) for p in pilares]
-    total = [sum(1 for r in revision if r["pilar"] == p) for p in pilares]
-    fig, ax = plt.subplots(figsize=(7.5, 2.8))
-    ax.barh(pilares, cumple, color="#168373", label="Categoría presente")
-    ax.barh(pilares, [t - c for t, c in zip(total, cumple)], left=cumple, color="#637c87", label="Categoría ausente")
-    for i, (c, t) in enumerate(zip(cumple, total)):
-        ax.text(t + 0.05, i, f"{c} de {t}", va="center", fontsize=9)
-    ax.invert_yaxis()
-    ax.set_xlim(0, max(total) + 0.8)
-    ax.set_xticks([])
-    ax.legend(loc="lower right", fontsize=8, frameon=False)
-    ax.set_title(f"Presencia de categorías: {sum(cumple)} de {sum(total)}", fontsize=11, fontweight="bold", loc="left")
-    for lado in ("top", "right", "bottom"):
-        ax.spines[lado].set_visible(False)
+    pilares=list(dict.fromkeys(r['pilar'] for r in revision))
+    cumple=[sum(r['cumple'] for r in revision if r['pilar']==p) for p in pilares]
+    total=[sum(r['pilar']==p for r in revision) for p in pilares]
+    fig,ax=plt.subplots(figsize=(8,3.5));fig.patch.set_facecolor(_PAPEL);ax.set_facecolor(_PAPEL)
+    ax.barh(pilares,total,color='#d6d2c8',height=.55)
+    ax.barh(pilares,cumple,color=_NARANJA,height=.55)
+    for i,(c,t) in enumerate(zip(cumple,total)):
+        ax.text(t+.08,i,f'{c}/{t}',va='center',fontfamily=_MONO,fontsize=10,color=_NEGRO)
+    ax.set_xlim(0,max(total)+.65);ax.invert_yaxis();ax.set_xticks([])
+    ax.set_title(f'PRESENCIA / {sum(cumple):02} DE {sum(total):02}',loc='left',fontfamily=_TITULO,fontweight='bold',fontsize=20,pad=18,color=_NEGRO)
+    ax.tick_params(axis='y',length=0,labelsize=10,colors=_NEGRO)
+    for spine in ax.spines.values():spine.set_visible(False)
+    fig.text(.02,.01,'NARANJA: PRESENTE / GRIS: AUSENTE — NO VALIDA CONFIGURACIÓN',fontfamily=_MONO,fontsize=7,color='#56524c')
+    fig.tight_layout(rect=[0,.06,1,1])
+    return _guardar(fig)
+
+
+@_serializar
+def matriz_decision(scores):
+    fig,ax=plt.subplots(figsize=(8,3.5));fig.patch.set_facecolor(_PAPEL);ax.set_facecolor(_PAPEL)
+    nombres=list(scores);valores=list(scores.values());mejor=max(valores)
+    ax.barh(nombres,[5]*len(nombres),color='#d6d2c8',height=.48)
+    ax.barh(nombres,valores,color=[_NARANJA if abs(v-mejor)<1e-9 else _NEGRO for v in valores],height=.48)
+    for i,v in enumerate(valores):ax.text(v+.08,i,f'{v:.2f}',va='center',fontfamily=_MONO,fontsize=10,color=_NEGRO)
+    ax.set_xlim(0,5.7);ax.invert_yaxis();ax.set_xticks([1,2,3,4,5]);ax.tick_params(axis='both',length=0,labelsize=10,colors=_NEGRO)
+    ax.set_title('DECISIÓN / JUICIOS DEL EQUIPO',loc='left',fontfamily=_TITULO,fontweight='bold',fontsize=20,pad=18,color=_NEGRO)
+    for spine in ax.spines.values():spine.set_visible(False)
+    fig.text(.02,.01,'ESCALA 1–5 / NO ES BENCHMARKING NI ESTIMACIÓN DE PRECIO',fontfamily=_MONO,fontsize=7,color='#56524c')
+    fig.tight_layout(rect=[0,.06,1,1])
     return _guardar(fig)
