@@ -85,7 +85,7 @@ Verifique precios, regiones y límites antes de aprovisionar:
         with gr.Tab('Preguntar'):
             arquitecto.pestana_preguntar(diseno_actual)
     gr.HTML('<footer id="pie">Computación en la Nube · Facultad de Estadística · Universidad Santo Tomás<br>'
-            'Proyecto académico · Equipo USTA · versión 1.1<br>'
+            'Proyecto académico · Equipo USTA · versión 1.2<br>'
             'No ingrese claves ni datos personales. El filtro automático es parcial; revise su texto antes de enviarlo a Gemini.</footer>')
     demo.load(estado_cuota, outputs=cuota)
     demo.load(arquitecto.ver_plantilla, inputs=[plantilla, nube], outputs=[descripcion, *salidas])

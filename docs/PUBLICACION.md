@@ -28,7 +28,7 @@ Las evidencias están en `docs/evidencias/render`: capturas, respuesta de conexi
 
 ## Paso 28: mantenimiento
 
-El cambio visible de mantenimiento añade **“Proyecto académico · Equipo USTA · versión 1.1”** al pie de página de `app.py`. Se conserva la firma de los cuatro autores. El laboratorio autocontenido se regenera para contener el mismo código.
+El cambio visible de mantenimiento añade **“Proyecto académico · Equipo USTA · versión 1.2”** al pie de página de `app.py`. Se conserva la firma de los cuatro autores. El laboratorio autocontenido se regenera para contener el mismo código.
 
 Después de subir el cambio, consulte el despliegue con trigger `new_commit` / Auto-Deploy en Render y compruebe el pie de página en la URL pública. El historial permite ubicar Rollback; no es necesario ejecutarlo para mantener esta versión. Los resultados finales de esa comprobación se incluyen en la entrega descargable.
 
