@@ -1,0 +1,3458 @@
+[
+  {
+    "tema": "light",
+    "pestana": "Inicio",
+    "texto": "Diseñe con criterio. Compare tres nubes.\nConvierta una idea en un diag",
+    "frente": [
+      200,
+      215,
+      223
+    ],
+    "fondo": [
+      20,
+      44,
+      57
+    ],
+    "contraste": 9.83
+  },
+  {
+    "tema": "light",
+    "pestana": "Inicio",
+    "texto": "Inicio",
+    "frente": [
+      36,
+      55,
+      70
+    ],
+    "fondo": [
+      240,
+      253,
+      250
+    ],
+    "contraste": 11.78
+  },
+  {
+    "tema": "light",
+    "pestana": "Inicio",
+    "texto": "Diseñar",
+    "frente": [
+      36,
+      55,
+      70
+    ],
+    "fondo": [
+      255,
+      255,
+      255
+    ],
+    "contraste": 12.28
+  },
+  {
+    "tema": "light",
+    "pestana": "Inicio",
+    "texto": "Plantillas",
+    "frente": [
+      36,
+      55,
+      70
+    ],
+    "fondo": [
+      255,
+      255,
+      255
+    ],
+    "contraste": 12.28
+  },
+  {
+    "tema": "light",
+    "pestana": "Inicio",
+    "texto": "Revisar",
+    "frente": [
+      36,
+      55,
+      70
+    ],
+    "fondo": [
+      255,
+      255,
+      255
+    ],
+    "contraste": 12.28
+  },
+  {
+    "tema": "light",
+    "pestana": "Inicio",
+    "texto": "Preguntar",
+    "frente": [
+      36,
+      55,
+      70
+    ],
+    "fondo": [
+      255,
+      255,
+      255
+    ],
+    "contraste": 12.28
+  },
+  {
+    "tema": "light",
+    "pestana": "Inicio",
+    "texto": "03",
+    "frente": [
+      36,
+      55,
+      70
+    ],
+    "fondo": [
+      255,
+      255,
+      255
+    ],
+    "contraste": 12.28
+  },
+  {
+    "tema": "light",
+    "pestana": "Inicio",
+    "texto": "Nubes para comparar",
+    "frente": [
+      82,
+      103,
+      116
+    ],
+    "fondo": [
+      255,
+      255,
+      255
+    ],
+    "contraste": 5.91
+  },
+  {
+    "tema": "light",
+    "pestana": "Inicio",
+    "texto": "06",
+    "frente": [
+      36,
+      55,
+      70
+    ],
+    "fondo": [
+      255,
+      255,
+      255
+    ],
+    "contraste": 12.28
+  },
+  {
+    "tema": "light",
+    "pestana": "Inicio",
+    "texto": "Arquitecturas de referencia",
+    "frente": [
+      82,
+      103,
+      116
+    ],
+    "fondo": [
+      255,
+      255,
+      255
+    ],
+    "contraste": 5.91
+  },
+  {
+    "tema": "light",
+    "pestana": "Inicio",
+    "texto": "08",
+    "frente": [
+      36,
+      55,
+      70
+    ],
+    "fondo": [
+      255,
+      255,
+      255
+    ],
+    "contraste": 12.28
+  },
+  {
+    "tema": "light",
+    "pestana": "Inicio",
+    "texto": "Comprobaciones de presencia",
+    "frente": [
+      82,
+      103,
+      116
+    ],
+    "fondo": [
+      255,
+      255,
+      255
+    ],
+    "contraste": 5.91
+  },
+  {
+    "tema": "light",
+    "pestana": "Inicio",
+    "texto": "Del problema a una arquitectura que pueda explicar",
+    "frente": [
+      36,
+      55,
+      70
+    ],
+    "fondo": [
+      255,
+      255,
+      255
+    ],
+    "contraste": 12.28
+  },
+  {
+    "tema": "light",
+    "pestana": "Inicio",
+    "texto": "Describa su proyecto, compare servicios entre nubes y revise qué falta",
+    "frente": [
+      36,
+      55,
+      70
+    ],
+    "fondo": [
+      255,
+      255,
+      255
+    ],
+    "contraste": 12.28
+  },
+  {
+    "tema": "light",
+    "pestana": "Inicio",
+    "texto": "Espacio",
+    "frente": [
+      36,
+      55,
+      70
+    ],
+    "fondo": [
+      248,
+      250,
+      252
+    ],
+    "contraste": 11.74
+  },
+  {
+    "tema": "light",
+    "pestana": "Inicio",
+    "texto": "Qué obtiene",
+    "frente": [
+      36,
+      55,
+      70
+    ],
+    "fondo": [
+      248,
+      250,
+      252
+    ],
+    "contraste": 11.74
+  },
+  {
+    "tema": "light",
+    "pestana": "Inicio",
+    "texto": "Motor",
+    "frente": [
+      36,
+      55,
+      70
+    ],
+    "fondo": [
+      248,
+      250,
+      252
+    ],
+    "contraste": 11.74
+  },
+  {
+    "tema": "light",
+    "pestana": "Inicio",
+    "texto": "Diseñar",
+    "frente": [
+      36,
+      55,
+      70
+    ],
+    "fondo": [
+      255,
+      255,
+      255
+    ],
+    "contraste": 12.28
+  },
+  {
+    "tema": "light",
+    "pestana": "Inicio",
+    "texto": "Componentes, diagrama, decisiones, riesgos y primeros pasos",
+    "frente": [
+      36,
+      55,
+      70
+    ],
+    "fondo": [
+      255,
+      255,
+      255
+    ],
+    "contraste": 12.28
+  },
+  {
+    "tema": "light",
+    "pestana": "Inicio",
+    "texto": "Gemini + reglas",
+    "frente": [
+      36,
+      55,
+      70
+    ],
+    "fondo": [
+      255,
+      255,
+      255
+    ],
+    "contraste": 12.28
+  },
+  {
+    "tema": "light",
+    "pestana": "Inicio",
+    "texto": "Plantillas",
+    "frente": [
+      36,
+      55,
+      70
+    ],
+    "fondo": [
+      255,
+      255,
+      255
+    ],
+    "contraste": 12.28
+  },
+  {
+    "tema": "light",
+    "pestana": "Inicio",
+    "texto": "Seis referencias: web, lotes, sensores, ML, RAG y esta aplicación",
+    "frente": [
+      36,
+      55,
+      70
+    ],
+    "fondo": [
+      255,
+      255,
+      255
+    ],
+    "contraste": 12.28
+  },
+  {
+    "tema": "light",
+    "pestana": "Inicio",
+    "texto": "Catálogo local",
+    "frente": [
+      36,
+      55,
+      70
+    ],
+    "fondo": [
+      255,
+      255,
+      255
+    ],
+    "contraste": 12.28
+  },
+  {
+    "tema": "light",
+    "pestana": "Inicio",
+    "texto": "Revisar",
+    "frente": [
+      36,
+      55,
+      70
+    ],
+    "fondo": [
+      255,
+      255,
+      255
+    ],
+    "contraste": 12.28
+  },
+  {
+    "tema": "light",
+    "pestana": "Inicio",
+    "texto": "Ocho comprobaciones de presencia y registro de sus iteraciones",
+    "frente": [
+      36,
+      55,
+      70
+    ],
+    "fondo": [
+      255,
+      255,
+      255
+    ],
+    "contraste": 12.28
+  },
+  {
+    "tema": "light",
+    "pestana": "Inicio",
+    "texto": "Reglas locales",
+    "frente": [
+      36,
+      55,
+      70
+    ],
+    "fondo": [
+      255,
+      255,
+      255
+    ],
+    "contraste": 12.28
+  },
+  {
+    "tema": "light",
+    "pestana": "Inicio",
+    "texto": "Preguntar",
+    "frente": [
+      36,
+      55,
+      70
+    ],
+    "fondo": [
+      255,
+      255,
+      255
+    ],
+    "contraste": 12.28
+  },
+  {
+    "tema": "light",
+    "pestana": "Inicio",
+    "texto": "Conversación sobre el diseño seleccionado, hasta diez preguntas",
+    "frente": [
+      36,
+      55,
+      70
+    ],
+    "fondo": [
+      255,
+      255,
+      255
+    ],
+    "contraste": 12.28
+  },
+  {
+    "tema": "light",
+    "pestana": "Inicio",
+    "texto": "Gemini",
+    "frente": [
+      36,
+      55,
+      70
+    ],
+    "fondo": [
+      255,
+      255,
+      255
+    ],
+    "contraste": 12.28
+  },
+  {
+    "tema": "light",
+    "pestana": "Inicio",
+    "texto": "Para empezar sin clave: abra Plantillas, elija un caso y cambie de nub",
+    "frente": [
+      36,
+      55,
+      70
+    ],
+    "fondo": [
+      255,
+      255,
+      255
+    ],
+    "contraste": 12.28
+  },
+  {
+    "tema": "light",
+    "pestana": "Inicio",
+    "texto": "Para una propuesta propia: abra Diseñar, describa los datos, usuarios ",
+    "frente": [
+      36,
+      55,
+      70
+    ],
+    "fondo": [
+      255,
+      255,
+      255
+    ],
+    "contraste": 12.28
+  },
+  {
+    "tema": "light",
+    "pestana": "Inicio",
+    "texto": "Conexión y presupuesto",
+    "frente": [
+      36,
+      55,
+      70
+    ],
+    "fondo": [
+      226,
+      232,
+      240
+    ],
+    "contraste": 9.96
+  },
+  {
+    "tema": "light",
+    "pestana": "Inicio",
+    "texto": "Sin clave de API · Plantillas y Revisar disponibles",
+    "frente": [
+      36,
+      55,
+      70
+    ],
+    "fondo": [
+      226,
+      232,
+      240
+    ],
+    "contraste": 9.96
+  },
+  {
+    "tema": "light",
+    "pestana": "Inicio",
+    "texto": "Presupuesto local: 50/50 intentos disponibles. Se reinicia a medianoch",
+    "frente": [
+      36,
+      55,
+      70
+    ],
+    "fondo": [
+      226,
+      232,
+      240
+    ],
+    "contraste": 9.96
+  },
+  {
+    "tema": "light",
+    "pestana": "Inicio",
+    "texto": "Probar conexión con Gemini",
+    "frente": [
+      255,
+      255,
+      255
+    ],
+    "fondo": [
+      15,
+      118,
+      110
+    ],
+    "contraste": 5.47
+  },
+  {
+    "tema": "light",
+    "pestana": "Inicio",
+    "texto": "El chat de Gemini y la API son accesos distintos. Configure su clave e",
+    "frente": [
+      36,
+      55,
+      70
+    ],
+    "fondo": [
+      255,
+      255,
+      255
+    ],
+    "contraste": 12.28
+  },
+  {
+    "tema": "light",
+    "pestana": "Diseñar",
+    "texto": "Diseñe con criterio. Compare tres nubes.\nConvierta una idea en un diag",
+    "frente": [
+      200,
+      215,
+      223
+    ],
+    "fondo": [
+      20,
+      44,
+      57
+    ],
+    "contraste": 9.83
+  },
+  {
+    "tema": "light",
+    "pestana": "Diseñar",
+    "texto": "Inicio",
+    "frente": [
+      36,
+      55,
+      70
+    ],
+    "fondo": [
+      255,
+      255,
+      255
+    ],
+    "contraste": 12.28
+  },
+  {
+    "tema": "light",
+    "pestana": "Diseñar",
+    "texto": "Diseñar",
+    "frente": [
+      36,
+      55,
+      70
+    ],
+    "fondo": [
+      240,
+      253,
+      250
+    ],
+    "contraste": 11.78
+  },
+  {
+    "tema": "light",
+    "pestana": "Diseñar",
+    "texto": "Plantillas",
+    "frente": [
+      36,
+      55,
+      70
+    ],
+    "fondo": [
+      255,
+      255,
+      255
+    ],
+    "contraste": 12.28
+  },
+  {
+    "tema": "light",
+    "pestana": "Diseñar",
+    "texto": "Revisar",
+    "frente": [
+      36,
+      55,
+      70
+    ],
+    "fondo": [
+      255,
+      255,
+      255
+    ],
+    "contraste": 12.28
+  },
+  {
+    "tema": "light",
+    "pestana": "Diseñar",
+    "texto": "Preguntar",
+    "frente": [
+      36,
+      55,
+      70
+    ],
+    "fondo": [
+      255,
+      255,
+      255
+    ],
+    "contraste": 12.28
+  },
+  {
+    "tema": "light",
+    "pestana": "Diseñar",
+    "texto": "Describa un proyecto: Gemini propone la arquitectura (1 consulta) y la",
+    "frente": [
+      36,
+      55,
+      70
+    ],
+    "fondo": [
+      255,
+      255,
+      255
+    ],
+    "contraste": 12.28
+  },
+  {
+    "tema": "light",
+    "pestana": "Diseñar",
+    "texto": "Diseñar arquitectura",
+    "frente": [
+      255,
+      255,
+      255
+    ],
+    "fondo": [
+      15,
+      118,
+      110
+    ],
+    "contraste": 5.47
+  },
+  {
+    "tema": "light",
+    "pestana": "Diseñar",
+    "texto": "Proyectos de ejemplo (clic para llenar la caja)",
+    "frente": [
+      36,
+      55,
+      70
+    ],
+    "fondo": [
+      255,
+      255,
+      255
+    ],
+    "contraste": 12.28
+  },
+  {
+    "tema": "light",
+    "pestana": "Diseñar",
+    "texto": "Equivalentes",
+    "frente": [
+      36,
+      55,
+      70
+    ],
+    "fondo": [
+      240,
+      253,
+      250
+    ],
+    "contraste": 11.78
+  },
+  {
+    "tema": "light",
+    "pestana": "Diseñar",
+    "texto": "Buenas prácticas",
+    "frente": [
+      36,
+      55,
+      70
+    ],
+    "fondo": [
+      255,
+      255,
+      255
+    ],
+    "contraste": 12.28
+  },
+  {
+    "tema": "light",
+    "pestana": "Diseñar",
+    "texto": "Cómo cobra",
+    "frente": [
+      36,
+      55,
+      70
+    ],
+    "fondo": [
+      255,
+      255,
+      255
+    ],
+    "contraste": 12.28
+  },
+  {
+    "tema": "light",
+    "pestana": "Plantillas",
+    "texto": "Diseñe con criterio. Compare tres nubes.\nConvierta una idea en un diag",
+    "frente": [
+      200,
+      215,
+      223
+    ],
+    "fondo": [
+      20,
+      44,
+      57
+    ],
+    "contraste": 9.83
+  },
+  {
+    "tema": "light",
+    "pestana": "Plantillas",
+    "texto": "Inicio",
+    "frente": [
+      36,
+      55,
+      70
+    ],
+    "fondo": [
+      255,
+      255,
+      255
+    ],
+    "contraste": 12.28
+  },
+  {
+    "tema": "light",
+    "pestana": "Plantillas",
+    "texto": "Diseñar",
+    "frente": [
+      36,
+      55,
+      70
+    ],
+    "fondo": [
+      255,
+      255,
+      255
+    ],
+    "contraste": 12.28
+  },
+  {
+    "tema": "light",
+    "pestana": "Plantillas",
+    "texto": "Plantillas",
+    "frente": [
+      36,
+      55,
+      70
+    ],
+    "fondo": [
+      240,
+      253,
+      250
+    ],
+    "contraste": 11.78
+  },
+  {
+    "tema": "light",
+    "pestana": "Plantillas",
+    "texto": "Revisar",
+    "frente": [
+      36,
+      55,
+      70
+    ],
+    "fondo": [
+      255,
+      255,
+      255
+    ],
+    "contraste": 12.28
+  },
+  {
+    "tema": "light",
+    "pestana": "Plantillas",
+    "texto": "Preguntar",
+    "frente": [
+      36,
+      55,
+      70
+    ],
+    "fondo": [
+      255,
+      255,
+      255
+    ],
+    "contraste": 12.28
+  },
+  {
+    "tema": "light",
+    "pestana": "Plantillas",
+    "texto": "Seis arquitecturas de referencia para proyectos de datos e IA. No usan",
+    "frente": [
+      36,
+      55,
+      70
+    ],
+    "fondo": [
+      255,
+      255,
+      255
+    ],
+    "contraste": 12.28
+  },
+  {
+    "tema": "light",
+    "pestana": "Plantillas",
+    "texto": "Web o API con contenedores. Una app web o una API en un contenedor que",
+    "frente": [
+      36,
+      55,
+      70
+    ],
+    "fondo": [
+      255,
+      255,
+      255
+    ],
+    "contraste": 12.28
+  },
+  {
+    "tema": "light",
+    "pestana": "Plantillas",
+    "texto": "Equivalentes",
+    "frente": [
+      36,
+      55,
+      70
+    ],
+    "fondo": [
+      240,
+      253,
+      250
+    ],
+    "contraste": 11.78
+  },
+  {
+    "tema": "light",
+    "pestana": "Plantillas",
+    "texto": "Buenas prácticas",
+    "frente": [
+      36,
+      55,
+      70
+    ],
+    "fondo": [
+      255,
+      255,
+      255
+    ],
+    "contraste": 12.28
+  },
+  {
+    "tema": "light",
+    "pestana": "Plantillas",
+    "texto": "Cómo cobra",
+    "frente": [
+      36,
+      55,
+      70
+    ],
+    "fondo": [
+      255,
+      255,
+      255
+    ],
+    "contraste": 12.28
+  },
+  {
+    "tema": "light",
+    "pestana": "Plantillas",
+    "texto": "Componente",
+    "frente": [
+      36,
+      55,
+      70
+    ],
+    "fondo": [
+      248,
+      250,
+      252
+    ],
+    "contraste": 11.74
+  },
+  {
+    "tema": "light",
+    "pestana": "Plantillas",
+    "texto": "Categoría",
+    "frente": [
+      36,
+      55,
+      70
+    ],
+    "fondo": [
+      248,
+      250,
+      252
+    ],
+    "contraste": 11.74
+  },
+  {
+    "tema": "light",
+    "pestana": "Plantillas",
+    "texto": "Google Cloud",
+    "frente": [
+      36,
+      55,
+      70
+    ],
+    "fondo": [
+      248,
+      250,
+      252
+    ],
+    "contraste": 11.74
+  },
+  {
+    "tema": "light",
+    "pestana": "Plantillas",
+    "texto": "AWS",
+    "frente": [
+      36,
+      55,
+      70
+    ],
+    "fondo": [
+      248,
+      250,
+      252
+    ],
+    "contraste": 11.74
+  },
+  {
+    "tema": "light",
+    "pestana": "Plantillas",
+    "texto": "Azure",
+    "frente": [
+      36,
+      55,
+      70
+    ],
+    "fondo": [
+      248,
+      250,
+      252
+    ],
+    "contraste": 11.74
+  },
+  {
+    "tema": "light",
+    "pestana": "Plantillas",
+    "texto": "API en contenedor",
+    "frente": [
+      36,
+      55,
+      70
+    ],
+    "fondo": [
+      255,
+      255,
+      255
+    ],
+    "contraste": 12.28
+  },
+  {
+    "tema": "light",
+    "pestana": "Plantillas",
+    "texto": "Contenedores sin servidor",
+    "frente": [
+      36,
+      55,
+      70
+    ],
+    "fondo": [
+      255,
+      255,
+      255
+    ],
+    "contraste": 12.28
+  },
+  {
+    "tema": "light",
+    "pestana": "Plantillas",
+    "texto": "Cloud Run",
+    "frente": [
+      36,
+      55,
+      70
+    ],
+    "fondo": [
+      255,
+      255,
+      255
+    ],
+    "contraste": 12.28
+  },
+  {
+    "tema": "light",
+    "pestana": "Plantillas",
+    "texto": "Amazon ECS Express Mode",
+    "frente": [
+      36,
+      55,
+      70
+    ],
+    "fondo": [
+      255,
+      255,
+      255
+    ],
+    "contraste": 12.28
+  },
+  {
+    "tema": "light",
+    "pestana": "Plantillas",
+    "texto": "Azure Container Apps",
+    "frente": [
+      36,
+      55,
+      70
+    ],
+    "fondo": [
+      255,
+      255,
+      255
+    ],
+    "contraste": 12.28
+  },
+  {
+    "tema": "light",
+    "pestana": "Plantillas",
+    "texto": "Base de datos",
+    "frente": [
+      36,
+      55,
+      70
+    ],
+    "fondo": [
+      255,
+      255,
+      255
+    ],
+    "contraste": 12.28
+  },
+  {
+    "tema": "light",
+    "pestana": "Plantillas",
+    "texto": "Base de datos relacional",
+    "frente": [
+      36,
+      55,
+      70
+    ],
+    "fondo": [
+      255,
+      255,
+      255
+    ],
+    "contraste": 12.28
+  },
+  {
+    "tema": "light",
+    "pestana": "Plantillas",
+    "texto": "Cloud SQL",
+    "frente": [
+      36,
+      55,
+      70
+    ],
+    "fondo": [
+      255,
+      255,
+      255
+    ],
+    "contraste": 12.28
+  },
+  {
+    "tema": "light",
+    "pestana": "Plantillas",
+    "texto": "Amazon RDS",
+    "frente": [
+      36,
+      55,
+      70
+    ],
+    "fondo": [
+      255,
+      255,
+      255
+    ],
+    "contraste": 12.28
+  },
+  {
+    "tema": "light",
+    "pestana": "Plantillas",
+    "texto": "Azure SQL Database",
+    "frente": [
+      36,
+      55,
+      70
+    ],
+    "fondo": [
+      255,
+      255,
+      255
+    ],
+    "contraste": 12.28
+  },
+  {
+    "tema": "light",
+    "pestana": "Plantillas",
+    "texto": "Clave de la API",
+    "frente": [
+      36,
+      55,
+      70
+    ],
+    "fondo": [
+      255,
+      255,
+      255
+    ],
+    "contraste": 12.28
+  },
+  {
+    "tema": "light",
+    "pestana": "Plantillas",
+    "texto": "Gestión de secretos",
+    "frente": [
+      36,
+      55,
+      70
+    ],
+    "fondo": [
+      255,
+      255,
+      255
+    ],
+    "contraste": 12.28
+  },
+  {
+    "tema": "light",
+    "pestana": "Plantillas",
+    "texto": "Secret Manager",
+    "frente": [
+      36,
+      55,
+      70
+    ],
+    "fondo": [
+      255,
+      255,
+      255
+    ],
+    "contraste": 12.28
+  },
+  {
+    "tema": "light",
+    "pestana": "Plantillas",
+    "texto": "AWS Secrets Manager",
+    "frente": [
+      36,
+      55,
+      70
+    ],
+    "fondo": [
+      255,
+      255,
+      255
+    ],
+    "contraste": 12.28
+  },
+  {
+    "tema": "light",
+    "pestana": "Plantillas",
+    "texto": "Azure Key Vault",
+    "frente": [
+      36,
+      55,
+      70
+    ],
+    "fondo": [
+      255,
+      255,
+      255
+    ],
+    "contraste": 12.28
+  },
+  {
+    "tema": "light",
+    "pestana": "Plantillas",
+    "texto": "Construcción",
+    "frente": [
+      36,
+      55,
+      70
+    ],
+    "fondo": [
+      255,
+      255,
+      255
+    ],
+    "contraste": 12.28
+  },
+  {
+    "tema": "light",
+    "pestana": "Plantillas",
+    "texto": "Construcción automática (CI/CD)",
+    "frente": [
+      36,
+      55,
+      70
+    ],
+    "fondo": [
+      255,
+      255,
+      255
+    ],
+    "contraste": 12.28
+  },
+  {
+    "tema": "light",
+    "pestana": "Plantillas",
+    "texto": "Cloud Build",
+    "frente": [
+      36,
+      55,
+      70
+    ],
+    "fondo": [
+      255,
+      255,
+      255
+    ],
+    "contraste": 12.28
+  },
+  {
+    "tema": "light",
+    "pestana": "Plantillas",
+    "texto": "AWS CodeBuild",
+    "frente": [
+      36,
+      55,
+      70
+    ],
+    "fondo": [
+      255,
+      255,
+      255
+    ],
+    "contraste": 12.28
+  },
+  {
+    "tema": "light",
+    "pestana": "Plantillas",
+    "texto": "Azure Pipelines",
+    "frente": [
+      36,
+      55,
+      70
+    ],
+    "fondo": [
+      255,
+      255,
+      255
+    ],
+    "contraste": 12.28
+  },
+  {
+    "tema": "light",
+    "pestana": "Plantillas",
+    "texto": "Imágenes",
+    "frente": [
+      36,
+      55,
+      70
+    ],
+    "fondo": [
+      255,
+      255,
+      255
+    ],
+    "contraste": 12.28
+  },
+  {
+    "tema": "light",
+    "pestana": "Plantillas",
+    "texto": "Registro de imágenes",
+    "frente": [
+      36,
+      55,
+      70
+    ],
+    "fondo": [
+      255,
+      255,
+      255
+    ],
+    "contraste": 12.28
+  },
+  {
+    "tema": "light",
+    "pestana": "Plantillas",
+    "texto": "Artifact Registry",
+    "frente": [
+      36,
+      55,
+      70
+    ],
+    "fondo": [
+      255,
+      255,
+      255
+    ],
+    "contraste": 12.28
+  },
+  {
+    "tema": "light",
+    "pestana": "Plantillas",
+    "texto": "Amazon ECR",
+    "frente": [
+      36,
+      55,
+      70
+    ],
+    "fondo": [
+      255,
+      255,
+      255
+    ],
+    "contraste": 12.28
+  },
+  {
+    "tema": "light",
+    "pestana": "Plantillas",
+    "texto": "Azure Container Registry",
+    "frente": [
+      36,
+      55,
+      70
+    ],
+    "fondo": [
+      255,
+      255,
+      255
+    ],
+    "contraste": 12.28
+  },
+  {
+    "tema": "light",
+    "pestana": "Plantillas",
+    "texto": "Usar esta plantilla en Preguntar",
+    "frente": [
+      255,
+      255,
+      255
+    ],
+    "fondo": [
+      15,
+      118,
+      110
+    ],
+    "contraste": 5.47
+  },
+  {
+    "tema": "light",
+    "pestana": "Revisar",
+    "texto": "Diseñe con criterio. Compare tres nubes.\nConvierta una idea en un diag",
+    "frente": [
+      200,
+      215,
+      223
+    ],
+    "fondo": [
+      20,
+      44,
+      57
+    ],
+    "contraste": 9.83
+  },
+  {
+    "tema": "light",
+    "pestana": "Revisar",
+    "texto": "Inicio",
+    "frente": [
+      36,
+      55,
+      70
+    ],
+    "fondo": [
+      255,
+      255,
+      255
+    ],
+    "contraste": 12.28
+  },
+  {
+    "tema": "light",
+    "pestana": "Revisar",
+    "texto": "Diseñar",
+    "frente": [
+      36,
+      55,
+      70
+    ],
+    "fondo": [
+      255,
+      255,
+      255
+    ],
+    "contraste": 12.28
+  },
+  {
+    "tema": "light",
+    "pestana": "Revisar",
+    "texto": "Plantillas",
+    "frente": [
+      36,
+      55,
+      70
+    ],
+    "fondo": [
+      255,
+      255,
+      255
+    ],
+    "contraste": 12.28
+  },
+  {
+    "tema": "light",
+    "pestana": "Revisar",
+    "texto": "Revisar",
+    "frente": [
+      36,
+      55,
+      70
+    ],
+    "fondo": [
+      240,
+      253,
+      250
+    ],
+    "contraste": 11.78
+  },
+  {
+    "tema": "light",
+    "pestana": "Revisar",
+    "texto": "Preguntar",
+    "frente": [
+      36,
+      55,
+      70
+    ],
+    "fondo": [
+      255,
+      255,
+      255
+    ],
+    "contraste": 12.28
+  },
+  {
+    "tema": "light",
+    "pestana": "Revisar",
+    "texto": "Escriba los servicios de una arquitectura, uno por línea y de cualquie",
+    "frente": [
+      36,
+      55,
+      70
+    ],
+    "fondo": [
+      255,
+      255,
+      255
+    ],
+    "contraste": 12.28
+  },
+  {
+    "tema": "light",
+    "pestana": "Revisar",
+    "texto": "Revisar arquitectura",
+    "frente": [
+      255,
+      255,
+      255
+    ],
+    "fondo": [
+      15,
+      118,
+      110
+    ],
+    "contraste": 5.47
+  },
+  {
+    "tema": "light",
+    "pestana": "Revisar",
+    "texto": "Listas de ejemplo (clic para llenar la caja)",
+    "frente": [
+      36,
+      55,
+      70
+    ],
+    "fondo": [
+      255,
+      255,
+      255
+    ],
+    "contraste": 12.28
+  },
+  {
+    "tema": "light",
+    "pestana": "Revisar",
+    "texto": "Las revisiones de esta sesión aparecerán aquí para comparar sus mejora",
+    "frente": [
+      36,
+      55,
+      70
+    ],
+    "fondo": [
+      255,
+      255,
+      255
+    ],
+    "contraste": 12.28
+  },
+  {
+    "tema": "light",
+    "pestana": "Preguntar",
+    "texto": "Diseñe con criterio. Compare tres nubes.\nConvierta una idea en un diag",
+    "frente": [
+      200,
+      215,
+      223
+    ],
+    "fondo": [
+      20,
+      44,
+      57
+    ],
+    "contraste": 9.83
+  },
+  {
+    "tema": "light",
+    "pestana": "Preguntar",
+    "texto": "Inicio",
+    "frente": [
+      36,
+      55,
+      70
+    ],
+    "fondo": [
+      255,
+      255,
+      255
+    ],
+    "contraste": 12.28
+  },
+  {
+    "tema": "light",
+    "pestana": "Preguntar",
+    "texto": "Diseñar",
+    "frente": [
+      36,
+      55,
+      70
+    ],
+    "fondo": [
+      255,
+      255,
+      255
+    ],
+    "contraste": 12.28
+  },
+  {
+    "tema": "light",
+    "pestana": "Preguntar",
+    "texto": "Plantillas",
+    "frente": [
+      36,
+      55,
+      70
+    ],
+    "fondo": [
+      255,
+      255,
+      255
+    ],
+    "contraste": 12.28
+  },
+  {
+    "tema": "light",
+    "pestana": "Preguntar",
+    "texto": "Revisar",
+    "frente": [
+      36,
+      55,
+      70
+    ],
+    "fondo": [
+      255,
+      255,
+      255
+    ],
+    "contraste": 12.28
+  },
+  {
+    "tema": "light",
+    "pestana": "Preguntar",
+    "texto": "Preguntar",
+    "frente": [
+      36,
+      55,
+      70
+    ],
+    "fondo": [
+      240,
+      253,
+      250
+    ],
+    "contraste": 11.78
+  },
+  {
+    "tema": "light",
+    "pestana": "Preguntar",
+    "texto": "Todavía no hay una arquitectura. Diseñe una en la pestaña 🏗️ Diseñar ",
+    "frente": [
+      36,
+      55,
+      70
+    ],
+    "fondo": [
+      255,
+      255,
+      255
+    ],
+    "contraste": 12.28
+  },
+  {
+    "tema": "light",
+    "pestana": "Preguntar",
+    "texto": "Preguntas de ejemplo (clic para llenar la caja)",
+    "frente": [
+      36,
+      55,
+      70
+    ],
+    "fondo": [
+      255,
+      255,
+      255
+    ],
+    "contraste": 12.28
+  },
+  {
+    "tema": "dark",
+    "pestana": "Inicio",
+    "texto": "Diseñe con criterio. Compare tres nubes.\nConvierta una idea en un diag",
+    "frente": [
+      200,
+      215,
+      223
+    ],
+    "fondo": [
+      20,
+      44,
+      57
+    ],
+    "contraste": 9.83
+  },
+  {
+    "tema": "dark",
+    "pestana": "Inicio",
+    "texto": "Inicio",
+    "frente": [
+      226,
+      232,
+      240
+    ],
+    "fondo": [
+      51,
+      65,
+      85
+    ],
+    "contraste": 8.4
+  },
+  {
+    "tema": "dark",
+    "pestana": "Inicio",
+    "texto": "Diseñar",
+    "frente": [
+      226,
+      232,
+      240
+    ],
+    "fondo": [
+      10,
+      15,
+      30
+    ],
+    "contraste": 15.49
+  },
+  {
+    "tema": "dark",
+    "pestana": "Inicio",
+    "texto": "Plantillas",
+    "frente": [
+      226,
+      232,
+      240
+    ],
+    "fondo": [
+      10,
+      15,
+      30
+    ],
+    "contraste": 15.49
+  },
+  {
+    "tema": "dark",
+    "pestana": "Inicio",
+    "texto": "Revisar",
+    "frente": [
+      226,
+      232,
+      240
+    ],
+    "fondo": [
+      10,
+      15,
+      30
+    ],
+    "contraste": 15.49
+  },
+  {
+    "tema": "dark",
+    "pestana": "Inicio",
+    "texto": "Preguntar",
+    "frente": [
+      226,
+      232,
+      240
+    ],
+    "fondo": [
+      10,
+      15,
+      30
+    ],
+    "contraste": 15.49
+  },
+  {
+    "tema": "dark",
+    "pestana": "Inicio",
+    "texto": "03",
+    "frente": [
+      226,
+      232,
+      240
+    ],
+    "fondo": [
+      30,
+      41,
+      59
+    ],
+    "contraste": 11.87
+  },
+  {
+    "tema": "dark",
+    "pestana": "Inicio",
+    "texto": "Nubes para comparar",
+    "frente": [
+      183,
+      198,
+      214
+    ],
+    "fondo": [
+      30,
+      41,
+      59
+    ],
+    "contraste": 8.4
+  },
+  {
+    "tema": "dark",
+    "pestana": "Inicio",
+    "texto": "06",
+    "frente": [
+      226,
+      232,
+      240
+    ],
+    "fondo": [
+      30,
+      41,
+      59
+    ],
+    "contraste": 11.87
+  },
+  {
+    "tema": "dark",
+    "pestana": "Inicio",
+    "texto": "Arquitecturas de referencia",
+    "frente": [
+      183,
+      198,
+      214
+    ],
+    "fondo": [
+      30,
+      41,
+      59
+    ],
+    "contraste": 8.4
+  },
+  {
+    "tema": "dark",
+    "pestana": "Inicio",
+    "texto": "08",
+    "frente": [
+      226,
+      232,
+      240
+    ],
+    "fondo": [
+      30,
+      41,
+      59
+    ],
+    "contraste": 11.87
+  },
+  {
+    "tema": "dark",
+    "pestana": "Inicio",
+    "texto": "Comprobaciones de presencia",
+    "frente": [
+      183,
+      198,
+      214
+    ],
+    "fondo": [
+      30,
+      41,
+      59
+    ],
+    "contraste": 8.4
+  },
+  {
+    "tema": "dark",
+    "pestana": "Inicio",
+    "texto": "Del problema a una arquitectura que pueda explicar",
+    "frente": [
+      226,
+      232,
+      240
+    ],
+    "fondo": [
+      10,
+      15,
+      30
+    ],
+    "contraste": 15.49
+  },
+  {
+    "tema": "dark",
+    "pestana": "Inicio",
+    "texto": "Describa su proyecto, compare servicios entre nubes y revise qué falta",
+    "frente": [
+      226,
+      232,
+      240
+    ],
+    "fondo": [
+      10,
+      15,
+      30
+    ],
+    "contraste": 15.49
+  },
+  {
+    "tema": "dark",
+    "pestana": "Inicio",
+    "texto": "Espacio",
+    "frente": [
+      226,
+      232,
+      240
+    ],
+    "fondo": [
+      15,
+      23,
+      42
+    ],
+    "contraste": 14.48
+  },
+  {
+    "tema": "dark",
+    "pestana": "Inicio",
+    "texto": "Qué obtiene",
+    "frente": [
+      226,
+      232,
+      240
+    ],
+    "fondo": [
+      15,
+      23,
+      42
+    ],
+    "contraste": 14.48
+  },
+  {
+    "tema": "dark",
+    "pestana": "Inicio",
+    "texto": "Motor",
+    "frente": [
+      226,
+      232,
+      240
+    ],
+    "fondo": [
+      15,
+      23,
+      42
+    ],
+    "contraste": 14.48
+  },
+  {
+    "tema": "dark",
+    "pestana": "Inicio",
+    "texto": "Diseñar",
+    "frente": [
+      226,
+      232,
+      240
+    ],
+    "fondo": [
+      10,
+      15,
+      30
+    ],
+    "contraste": 15.49
+  },
+  {
+    "tema": "dark",
+    "pestana": "Inicio",
+    "texto": "Componentes, diagrama, decisiones, riesgos y primeros pasos",
+    "frente": [
+      226,
+      232,
+      240
+    ],
+    "fondo": [
+      10,
+      15,
+      30
+    ],
+    "contraste": 15.49
+  },
+  {
+    "tema": "dark",
+    "pestana": "Inicio",
+    "texto": "Gemini + reglas",
+    "frente": [
+      226,
+      232,
+      240
+    ],
+    "fondo": [
+      10,
+      15,
+      30
+    ],
+    "contraste": 15.49
+  },
+  {
+    "tema": "dark",
+    "pestana": "Inicio",
+    "texto": "Plantillas",
+    "frente": [
+      226,
+      232,
+      240
+    ],
+    "fondo": [
+      10,
+      15,
+      30
+    ],
+    "contraste": 15.49
+  },
+  {
+    "tema": "dark",
+    "pestana": "Inicio",
+    "texto": "Seis referencias: web, lotes, sensores, ML, RAG y esta aplicación",
+    "frente": [
+      226,
+      232,
+      240
+    ],
+    "fondo": [
+      10,
+      15,
+      30
+    ],
+    "contraste": 15.49
+  },
+  {
+    "tema": "dark",
+    "pestana": "Inicio",
+    "texto": "Catálogo local",
+    "frente": [
+      226,
+      232,
+      240
+    ],
+    "fondo": [
+      10,
+      15,
+      30
+    ],
+    "contraste": 15.49
+  },
+  {
+    "tema": "dark",
+    "pestana": "Inicio",
+    "texto": "Revisar",
+    "frente": [
+      226,
+      232,
+      240
+    ],
+    "fondo": [
+      10,
+      15,
+      30
+    ],
+    "contraste": 15.49
+  },
+  {
+    "tema": "dark",
+    "pestana": "Inicio",
+    "texto": "Ocho comprobaciones de presencia y registro de sus iteraciones",
+    "frente": [
+      226,
+      232,
+      240
+    ],
+    "fondo": [
+      10,
+      15,
+      30
+    ],
+    "contraste": 15.49
+  },
+  {
+    "tema": "dark",
+    "pestana": "Inicio",
+    "texto": "Reglas locales",
+    "frente": [
+      226,
+      232,
+      240
+    ],
+    "fondo": [
+      10,
+      15,
+      30
+    ],
+    "contraste": 15.49
+  },
+  {
+    "tema": "dark",
+    "pestana": "Inicio",
+    "texto": "Preguntar",
+    "frente": [
+      226,
+      232,
+      240
+    ],
+    "fondo": [
+      10,
+      15,
+      30
+    ],
+    "contraste": 15.49
+  },
+  {
+    "tema": "dark",
+    "pestana": "Inicio",
+    "texto": "Conversación sobre el diseño seleccionado, hasta diez preguntas",
+    "frente": [
+      226,
+      232,
+      240
+    ],
+    "fondo": [
+      10,
+      15,
+      30
+    ],
+    "contraste": 15.49
+  },
+  {
+    "tema": "dark",
+    "pestana": "Inicio",
+    "texto": "Gemini",
+    "frente": [
+      226,
+      232,
+      240
+    ],
+    "fondo": [
+      10,
+      15,
+      30
+    ],
+    "contraste": 15.49
+  },
+  {
+    "tema": "dark",
+    "pestana": "Inicio",
+    "texto": "Para empezar sin clave: abra Plantillas, elija un caso y cambie de nub",
+    "frente": [
+      226,
+      232,
+      240
+    ],
+    "fondo": [
+      10,
+      15,
+      30
+    ],
+    "contraste": 15.49
+  },
+  {
+    "tema": "dark",
+    "pestana": "Inicio",
+    "texto": "Para una propuesta propia: abra Diseñar, describa los datos, usuarios ",
+    "frente": [
+      226,
+      232,
+      240
+    ],
+    "fondo": [
+      10,
+      15,
+      30
+    ],
+    "contraste": 15.49
+  },
+  {
+    "tema": "dark",
+    "pestana": "Inicio",
+    "texto": "Conexión y presupuesto",
+    "frente": [
+      226,
+      232,
+      240
+    ],
+    "fondo": [
+      51,
+      65,
+      85
+    ],
+    "contraste": 8.4
+  },
+  {
+    "tema": "dark",
+    "pestana": "Inicio",
+    "texto": "Sin clave de API · Plantillas y Revisar disponibles",
+    "frente": [
+      226,
+      232,
+      240
+    ],
+    "fondo": [
+      51,
+      65,
+      85
+    ],
+    "contraste": 8.4
+  },
+  {
+    "tema": "dark",
+    "pestana": "Inicio",
+    "texto": "Presupuesto local: 50/50 intentos disponibles. Se reinicia a medianoch",
+    "frente": [
+      226,
+      232,
+      240
+    ],
+    "fondo": [
+      51,
+      65,
+      85
+    ],
+    "contraste": 8.4
+  },
+  {
+    "tema": "dark",
+    "pestana": "Inicio",
+    "texto": "Probar conexión con Gemini",
+    "frente": [
+      255,
+      255,
+      255
+    ],
+    "fondo": [
+      15,
+      118,
+      110
+    ],
+    "contraste": 5.47
+  },
+  {
+    "tema": "dark",
+    "pestana": "Inicio",
+    "texto": "El chat de Gemini y la API son accesos distintos. Configure su clave e",
+    "frente": [
+      226,
+      232,
+      240
+    ],
+    "fondo": [
+      10,
+      15,
+      30
+    ],
+    "contraste": 15.49
+  },
+  {
+    "tema": "dark",
+    "pestana": "Diseñar",
+    "texto": "Diseñe con criterio. Compare tres nubes.\nConvierta una idea en un diag",
+    "frente": [
+      200,
+      215,
+      223
+    ],
+    "fondo": [
+      20,
+      44,
+      57
+    ],
+    "contraste": 9.83
+  },
+  {
+    "tema": "dark",
+    "pestana": "Diseñar",
+    "texto": "Inicio",
+    "frente": [
+      226,
+      232,
+      240
+    ],
+    "fondo": [
+      10,
+      15,
+      30
+    ],
+    "contraste": 15.49
+  },
+  {
+    "tema": "dark",
+    "pestana": "Diseñar",
+    "texto": "Diseñar",
+    "frente": [
+      226,
+      232,
+      240
+    ],
+    "fondo": [
+      51,
+      65,
+      85
+    ],
+    "contraste": 8.4
+  },
+  {
+    "tema": "dark",
+    "pestana": "Diseñar",
+    "texto": "Plantillas",
+    "frente": [
+      226,
+      232,
+      240
+    ],
+    "fondo": [
+      10,
+      15,
+      30
+    ],
+    "contraste": 15.49
+  },
+  {
+    "tema": "dark",
+    "pestana": "Diseñar",
+    "texto": "Revisar",
+    "frente": [
+      226,
+      232,
+      240
+    ],
+    "fondo": [
+      10,
+      15,
+      30
+    ],
+    "contraste": 15.49
+  },
+  {
+    "tema": "dark",
+    "pestana": "Diseñar",
+    "texto": "Preguntar",
+    "frente": [
+      226,
+      232,
+      240
+    ],
+    "fondo": [
+      10,
+      15,
+      30
+    ],
+    "contraste": 15.49
+  },
+  {
+    "tema": "dark",
+    "pestana": "Diseñar",
+    "texto": "Describa un proyecto: Gemini propone la arquitectura (1 consulta) y la",
+    "frente": [
+      226,
+      232,
+      240
+    ],
+    "fondo": [
+      10,
+      15,
+      30
+    ],
+    "contraste": 15.49
+  },
+  {
+    "tema": "dark",
+    "pestana": "Diseñar",
+    "texto": "Diseñar arquitectura",
+    "frente": [
+      255,
+      255,
+      255
+    ],
+    "fondo": [
+      15,
+      118,
+      110
+    ],
+    "contraste": 5.47
+  },
+  {
+    "tema": "dark",
+    "pestana": "Diseñar",
+    "texto": "Proyectos de ejemplo (clic para llenar la caja)",
+    "frente": [
+      226,
+      232,
+      240
+    ],
+    "fondo": [
+      10,
+      15,
+      30
+    ],
+    "contraste": 15.49
+  },
+  {
+    "tema": "dark",
+    "pestana": "Diseñar",
+    "texto": "Equivalentes",
+    "frente": [
+      226,
+      232,
+      240
+    ],
+    "fondo": [
+      51,
+      65,
+      85
+    ],
+    "contraste": 8.4
+  },
+  {
+    "tema": "dark",
+    "pestana": "Diseñar",
+    "texto": "Buenas prácticas",
+    "frente": [
+      226,
+      232,
+      240
+    ],
+    "fondo": [
+      10,
+      15,
+      30
+    ],
+    "contraste": 15.49
+  },
+  {
+    "tema": "dark",
+    "pestana": "Diseñar",
+    "texto": "Cómo cobra",
+    "frente": [
+      226,
+      232,
+      240
+    ],
+    "fondo": [
+      10,
+      15,
+      30
+    ],
+    "contraste": 15.49
+  },
+  {
+    "tema": "dark",
+    "pestana": "Plantillas",
+    "texto": "Diseñe con criterio. Compare tres nubes.\nConvierta una idea en un diag",
+    "frente": [
+      200,
+      215,
+      223
+    ],
+    "fondo": [
+      20,
+      44,
+      57
+    ],
+    "contraste": 9.83
+  },
+  {
+    "tema": "dark",
+    "pestana": "Plantillas",
+    "texto": "Inicio",
+    "frente": [
+      226,
+      232,
+      240
+    ],
+    "fondo": [
+      10,
+      15,
+      30
+    ],
+    "contraste": 15.49
+  },
+  {
+    "tema": "dark",
+    "pestana": "Plantillas",
+    "texto": "Diseñar",
+    "frente": [
+      226,
+      232,
+      240
+    ],
+    "fondo": [
+      10,
+      15,
+      30
+    ],
+    "contraste": 15.49
+  },
+  {
+    "tema": "dark",
+    "pestana": "Plantillas",
+    "texto": "Plantillas",
+    "frente": [
+      226,
+      232,
+      240
+    ],
+    "fondo": [
+      51,
+      65,
+      85
+    ],
+    "contraste": 8.4
+  },
+  {
+    "tema": "dark",
+    "pestana": "Plantillas",
+    "texto": "Revisar",
+    "frente": [
+      226,
+      232,
+      240
+    ],
+    "fondo": [
+      10,
+      15,
+      30
+    ],
+    "contraste": 15.49
+  },
+  {
+    "tema": "dark",
+    "pestana": "Plantillas",
+    "texto": "Preguntar",
+    "frente": [
+      226,
+      232,
+      240
+    ],
+    "fondo": [
+      10,
+      15,
+      30
+    ],
+    "contraste": 15.49
+  },
+  {
+    "tema": "dark",
+    "pestana": "Plantillas",
+    "texto": "Seis arquitecturas de referencia para proyectos de datos e IA. No usan",
+    "frente": [
+      226,
+      232,
+      240
+    ],
+    "fondo": [
+      10,
+      15,
+      30
+    ],
+    "contraste": 15.49
+  },
+  {
+    "tema": "dark",
+    "pestana": "Plantillas",
+    "texto": "Web o API con contenedores. Una app web o una API en un contenedor que",
+    "frente": [
+      226,
+      232,
+      240
+    ],
+    "fondo": [
+      10,
+      15,
+      30
+    ],
+    "contraste": 15.49
+  },
+  {
+    "tema": "dark",
+    "pestana": "Plantillas",
+    "texto": "Equivalentes",
+    "frente": [
+      226,
+      232,
+      240
+    ],
+    "fondo": [
+      51,
+      65,
+      85
+    ],
+    "contraste": 8.4
+  },
+  {
+    "tema": "dark",
+    "pestana": "Plantillas",
+    "texto": "Buenas prácticas",
+    "frente": [
+      226,
+      232,
+      240
+    ],
+    "fondo": [
+      10,
+      15,
+      30
+    ],
+    "contraste": 15.49
+  },
+  {
+    "tema": "dark",
+    "pestana": "Plantillas",
+    "texto": "Cómo cobra",
+    "frente": [
+      226,
+      232,
+      240
+    ],
+    "fondo": [
+      10,
+      15,
+      30
+    ],
+    "contraste": 15.49
+  },
+  {
+    "tema": "dark",
+    "pestana": "Plantillas",
+    "texto": "Componente",
+    "frente": [
+      226,
+      232,
+      240
+    ],
+    "fondo": [
+      15,
+      23,
+      42
+    ],
+    "contraste": 14.48
+  },
+  {
+    "tema": "dark",
+    "pestana": "Plantillas",
+    "texto": "Categoría",
+    "frente": [
+      226,
+      232,
+      240
+    ],
+    "fondo": [
+      15,
+      23,
+      42
+    ],
+    "contraste": 14.48
+  },
+  {
+    "tema": "dark",
+    "pestana": "Plantillas",
+    "texto": "Google Cloud",
+    "frente": [
+      226,
+      232,
+      240
+    ],
+    "fondo": [
+      15,
+      23,
+      42
+    ],
+    "contraste": 14.48
+  },
+  {
+    "tema": "dark",
+    "pestana": "Plantillas",
+    "texto": "AWS",
+    "frente": [
+      226,
+      232,
+      240
+    ],
+    "fondo": [
+      15,
+      23,
+      42
+    ],
+    "contraste": 14.48
+  },
+  {
+    "tema": "dark",
+    "pestana": "Plantillas",
+    "texto": "Azure",
+    "frente": [
+      226,
+      232,
+      240
+    ],
+    "fondo": [
+      15,
+      23,
+      42
+    ],
+    "contraste": 14.48
+  },
+  {
+    "tema": "dark",
+    "pestana": "Plantillas",
+    "texto": "API en contenedor",
+    "frente": [
+      226,
+      232,
+      240
+    ],
+    "fondo": [
+      10,
+      15,
+      30
+    ],
+    "contraste": 15.49
+  },
+  {
+    "tema": "dark",
+    "pestana": "Plantillas",
+    "texto": "Contenedores sin servidor",
+    "frente": [
+      226,
+      232,
+      240
+    ],
+    "fondo": [
+      10,
+      15,
+      30
+    ],
+    "contraste": 15.49
+  },
+  {
+    "tema": "dark",
+    "pestana": "Plantillas",
+    "texto": "Cloud Run",
+    "frente": [
+      226,
+      232,
+      240
+    ],
+    "fondo": [
+      10,
+      15,
+      30
+    ],
+    "contraste": 15.49
+  },
+  {
+    "tema": "dark",
+    "pestana": "Plantillas",
+    "texto": "Amazon ECS Express Mode",
+    "frente": [
+      226,
+      232,
+      240
+    ],
+    "fondo": [
+      10,
+      15,
+      30
+    ],
+    "contraste": 15.49
+  },
+  {
+    "tema": "dark",
+    "pestana": "Plantillas",
+    "texto": "Azure Container Apps",
+    "frente": [
+      226,
+      232,
+      240
+    ],
+    "fondo": [
+      10,
+      15,
+      30
+    ],
+    "contraste": 15.49
+  },
+  {
+    "tema": "dark",
+    "pestana": "Plantillas",
+    "texto": "Base de datos",
+    "frente": [
+      226,
+      232,
+      240
+    ],
+    "fondo": [
+      10,
+      15,
+      30
+    ],
+    "contraste": 15.49
+  },
+  {
+    "tema": "dark",
+    "pestana": "Plantillas",
+    "texto": "Base de datos relacional",
+    "frente": [
+      226,
+      232,
+      240
+    ],
+    "fondo": [
+      10,
+      15,
+      30
+    ],
+    "contraste": 15.49
+  },
+  {
+    "tema": "dark",
+    "pestana": "Plantillas",
+    "texto": "Cloud SQL",
+    "frente": [
+      226,
+      232,
+      240
+    ],
+    "fondo": [
+      10,
+      15,
+      30
+    ],
+    "contraste": 15.49
+  },
+  {
+    "tema": "dark",
+    "pestana": "Plantillas",
+    "texto": "Amazon RDS",
+    "frente": [
+      226,
+      232,
+      240
+    ],
+    "fondo": [
+      10,
+      15,
+      30
+    ],
+    "contraste": 15.49
+  },
+  {
+    "tema": "dark",
+    "pestana": "Plantillas",
+    "texto": "Azure SQL Database",
+    "frente": [
+      226,
+      232,
+      240
+    ],
+    "fondo": [
+      10,
+      15,
+      30
+    ],
+    "contraste": 15.49
+  },
+  {
+    "tema": "dark",
+    "pestana": "Plantillas",
+    "texto": "Clave de la API",
+    "frente": [
+      226,
+      232,
+      240
+    ],
+    "fondo": [
+      10,
+      15,
+      30
+    ],
+    "contraste": 15.49
+  },
+  {
+    "tema": "dark",
+    "pestana": "Plantillas",
+    "texto": "Gestión de secretos",
+    "frente": [
+      226,
+      232,
+      240
+    ],
+    "fondo": [
+      10,
+      15,
+      30
+    ],
+    "contraste": 15.49
+  },
+  {
+    "tema": "dark",
+    "pestana": "Plantillas",
+    "texto": "Secret Manager",
+    "frente": [
+      226,
+      232,
+      240
+    ],
+    "fondo": [
+      10,
+      15,
+      30
+    ],
+    "contraste": 15.49
+  },
+  {
+    "tema": "dark",
+    "pestana": "Plantillas",
+    "texto": "AWS Secrets Manager",
+    "frente": [
+      226,
+      232,
+      240
+    ],
+    "fondo": [
+      10,
+      15,
+      30
+    ],
+    "contraste": 15.49
+  },
+  {
+    "tema": "dark",
+    "pestana": "Plantillas",
+    "texto": "Azure Key Vault",
+    "frente": [
+      226,
+      232,
+      240
+    ],
+    "fondo": [
+      10,
+      15,
+      30
+    ],
+    "contraste": 15.49
+  },
+  {
+    "tema": "dark",
+    "pestana": "Plantillas",
+    "texto": "Construcción",
+    "frente": [
+      226,
+      232,
+      240
+    ],
+    "fondo": [
+      10,
+      15,
+      30
+    ],
+    "contraste": 15.49
+  },
+  {
+    "tema": "dark",
+    "pestana": "Plantillas",
+    "texto": "Construcción automática (CI/CD)",
+    "frente": [
+      226,
+      232,
+      240
+    ],
+    "fondo": [
+      10,
+      15,
+      30
+    ],
+    "contraste": 15.49
+  },
+  {
+    "tema": "dark",
+    "pestana": "Plantillas",
+    "texto": "Cloud Build",
+    "frente": [
+      226,
+      232,
+      240
+    ],
+    "fondo": [
+      10,
+      15,
+      30
+    ],
+    "contraste": 15.49
+  },
+  {
+    "tema": "dark",
+    "pestana": "Plantillas",
+    "texto": "AWS CodeBuild",
+    "frente": [
+      226,
+      232,
+      240
+    ],
+    "fondo": [
+      10,
+      15,
+      30
+    ],
+    "contraste": 15.49
+  },
+  {
+    "tema": "dark",
+    "pestana": "Plantillas",
+    "texto": "Azure Pipelines",
+    "frente": [
+      226,
+      232,
+      240
+    ],
+    "fondo": [
+      10,
+      15,
+      30
+    ],
+    "contraste": 15.49
+  },
+  {
+    "tema": "dark",
+    "pestana": "Plantillas",
+    "texto": "Imágenes",
+    "frente": [
+      226,
+      232,
+      240
+    ],
+    "fondo": [
+      10,
+      15,
+      30
+    ],
+    "contraste": 15.49
+  },
+  {
+    "tema": "dark",
+    "pestana": "Plantillas",
+    "texto": "Registro de imágenes",
+    "frente": [
+      226,
+      232,
+      240
+    ],
+    "fondo": [
+      10,
+      15,
+      30
+    ],
+    "contraste": 15.49
+  },
+  {
+    "tema": "dark",
+    "pestana": "Plantillas",
+    "texto": "Artifact Registry",
+    "frente": [
+      226,
+      232,
+      240
+    ],
+    "fondo": [
+      10,
+      15,
+      30
+    ],
+    "contraste": 15.49
+  },
+  {
+    "tema": "dark",
+    "pestana": "Plantillas",
+    "texto": "Amazon ECR",
+    "frente": [
+      226,
+      232,
+      240
+    ],
+    "fondo": [
+      10,
+      15,
+      30
+    ],
+    "contraste": 15.49
+  },
+  {
+    "tema": "dark",
+    "pestana": "Plantillas",
+    "texto": "Azure Container Registry",
+    "frente": [
+      226,
+      232,
+      240
+    ],
+    "fondo": [
+      10,
+      15,
+      30
+    ],
+    "contraste": 15.49
+  },
+  {
+    "tema": "dark",
+    "pestana": "Plantillas",
+    "texto": "Usar esta plantilla en Preguntar",
+    "frente": [
+      255,
+      255,
+      255
+    ],
+    "fondo": [
+      15,
+      118,
+      110
+    ],
+    "contraste": 5.47
+  },
+  {
+    "tema": "dark",
+    "pestana": "Revisar",
+    "texto": "Diseñe con criterio. Compare tres nubes.\nConvierta una idea en un diag",
+    "frente": [
+      200,
+      215,
+      223
+    ],
+    "fondo": [
+      20,
+      44,
+      57
+    ],
+    "contraste": 9.83
+  },
+  {
+    "tema": "dark",
+    "pestana": "Revisar",
+    "texto": "Inicio",
+    "frente": [
+      226,
+      232,
+      240
+    ],
+    "fondo": [
+      10,
+      15,
+      30
+    ],
+    "contraste": 15.49
+  },
+  {
+    "tema": "dark",
+    "pestana": "Revisar",
+    "texto": "Diseñar",
+    "frente": [
+      226,
+      232,
+      240
+    ],
+    "fondo": [
+      10,
+      15,
+      30
+    ],
+    "contraste": 15.49
+  },
+  {
+    "tema": "dark",
+    "pestana": "Revisar",
+    "texto": "Plantillas",
+    "frente": [
+      226,
+      232,
+      240
+    ],
+    "fondo": [
+      10,
+      15,
+      30
+    ],
+    "contraste": 15.49
+  },
+  {
+    "tema": "dark",
+    "pestana": "Revisar",
+    "texto": "Revisar",
+    "frente": [
+      226,
+      232,
+      240
+    ],
+    "fondo": [
+      51,
+      65,
+      85
+    ],
+    "contraste": 8.4
+  },
+  {
+    "tema": "dark",
+    "pestana": "Revisar",
+    "texto": "Preguntar",
+    "frente": [
+      226,
+      232,
+      240
+    ],
+    "fondo": [
+      10,
+      15,
+      30
+    ],
+    "contraste": 15.49
+  },
+  {
+    "tema": "dark",
+    "pestana": "Revisar",
+    "texto": "Escriba los servicios de una arquitectura, uno por línea y de cualquie",
+    "frente": [
+      226,
+      232,
+      240
+    ],
+    "fondo": [
+      10,
+      15,
+      30
+    ],
+    "contraste": 15.49
+  },
+  {
+    "tema": "dark",
+    "pestana": "Revisar",
+    "texto": "Revisar arquitectura",
+    "frente": [
+      255,
+      255,
+      255
+    ],
+    "fondo": [
+      15,
+      118,
+      110
+    ],
+    "contraste": 5.47
+  },
+  {
+    "tema": "dark",
+    "pestana": "Revisar",
+    "texto": "Listas de ejemplo (clic para llenar la caja)",
+    "frente": [
+      226,
+      232,
+      240
+    ],
+    "fondo": [
+      10,
+      15,
+      30
+    ],
+    "contraste": 15.49
+  },
+  {
+    "tema": "dark",
+    "pestana": "Revisar",
+    "texto": "Las revisiones de esta sesión aparecerán aquí para comparar sus mejora",
+    "frente": [
+      226,
+      232,
+      240
+    ],
+    "fondo": [
+      10,
+      15,
+      30
+    ],
+    "contraste": 15.49
+  },
+  {
+    "tema": "dark",
+    "pestana": "Preguntar",
+    "texto": "Diseñe con criterio. Compare tres nubes.\nConvierta una idea en un diag",
+    "frente": [
+      200,
+      215,
+      223
+    ],
+    "fondo": [
+      20,
+      44,
+      57
+    ],
+    "contraste": 9.83
+  },
+  {
+    "tema": "dark",
+    "pestana": "Preguntar",
+    "texto": "Inicio",
+    "frente": [
+      226,
+      232,
+      240
+    ],
+    "fondo": [
+      10,
+      15,
+      30
+    ],
+    "contraste": 15.49
+  },
+  {
+    "tema": "dark",
+    "pestana": "Preguntar",
+    "texto": "Diseñar",
+    "frente": [
+      226,
+      232,
+      240
+    ],
+    "fondo": [
+      10,
+      15,
+      30
+    ],
+    "contraste": 15.49
+  },
+  {
+    "tema": "dark",
+    "pestana": "Preguntar",
+    "texto": "Plantillas",
+    "frente": [
+      226,
+      232,
+      240
+    ],
+    "fondo": [
+      10,
+      15,
+      30
+    ],
+    "contraste": 15.49
+  },
+  {
+    "tema": "dark",
+    "pestana": "Preguntar",
+    "texto": "Revisar",
+    "frente": [
+      226,
+      232,
+      240
+    ],
+    "fondo": [
+      10,
+      15,
+      30
+    ],
+    "contraste": 15.49
+  },
+  {
+    "tema": "dark",
+    "pestana": "Preguntar",
+    "texto": "Preguntar",
+    "frente": [
+      226,
+      232,
+      240
+    ],
+    "fondo": [
+      51,
+      65,
+      85
+    ],
+    "contraste": 8.4
+  },
+  {
+    "tema": "dark",
+    "pestana": "Preguntar",
+    "texto": "Todavía no hay una arquitectura. Diseñe una en la pestaña 🏗️ Diseñar ",
+    "frente": [
+      226,
+      232,
+      240
+    ],
+    "fondo": [
+      10,
+      15,
+      30
+    ],
+    "contraste": 15.49
+  },
+  {
+    "tema": "dark",
+    "pestana": "Preguntar",
+    "texto": "Preguntas de ejemplo (clic para llenar la caja)",
+    "frente": [
+      226,
+      232,
+      240
+    ],
+    "fondo": [
+      10,
+      15,
+      30
+    ],
+    "contraste": 15.49
+  }
+]

@@ -41,3 +41,7 @@ Después de subir el cambio, consulte el despliegue con trigger `new_commit` / A
 - Grabar el video con los cuatro integrantes, publicarlo según lo pedido y entregar los enlaces en Moodle.
 
 El plan Free puede suspenderse por inactividad; la cuota de Google y el contador local de la app son controles distintos. No se activaron upgrades ni facturación desde este trabajo. No se verificaron todas las configuraciones de la cuenta de Google.
+
+## Corrección visual 1.3
+
+Se corrigió la mezcla de fondos claros fijos y texto del tema oscuro. Las superficies, tablas, pestañas y textos usan ahora la paleta del tema activo. Se ajustaron botones y textos secundarios para alcanzar contraste de lectura. La prueba automatizada comprobó 216 combinaciones en cinco pestañas y dos temas, con vistas de 1440 y 390 px. El indicador de conexión ya refleja una verificación exitosa en la sesión. Las capturas están en `evidencias/temas`.
