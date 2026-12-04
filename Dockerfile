@@ -9,7 +9,8 @@ RUN pip install --no-cache-dir -r requirements.txt
 COPY --chmod=644 *.py ./
 COPY --chmod=644 estilo.css ./
 COPY --chmod=644 assets/fonts/*.ttf assets/fonts/*-OFL.txt ./assets/fonts/
-RUN useradd --create-home --uid 10001 appuser
+RUN useradd --create-home --uid 10001 appuser \
+    && chmod 755 /app/assets /app/assets/fonts
 USER appuser
 EXPOSE 7860
 HEALTHCHECK --interval=30s --timeout=5s --start-period=90s --retries=3 \
