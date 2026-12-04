@@ -1,0 +1,19 @@
+{
+  "resultado": "aprobado",
+  "errores_javascript": [],
+  "movil": {
+    "pantalla": 390,
+    "contenido": 390
+  },
+  "pruebas": [
+    "Inicio",
+    "Plantillas",
+    "Selección de contexto",
+    "Chat sin clave",
+    "Revisión 2/8 a 8/8",
+    "Respaldo explícito",
+    "Descarga ZIP",
+    "Móvil 390px"
+  ],
+  "gemini_real": false
+}
