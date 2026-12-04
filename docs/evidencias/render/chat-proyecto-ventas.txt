@@ -1,0 +1,9 @@
+¿Por qué este diseño es adecuado para lotes diarios y qué alternativa más sencilla evaluarías si cada CSV fuera pequeño?
+
+Estimado estudiante, este diseño es adecuado para lotes diarios porque utiliza una arquitectura sin servidor. Google Cloud Functions solo consume recursos y genera costos cuando procesa los archivos CSV por la noche, evitando pagar por servidores encendidos todo el día.
+
+Como alternativa más sencilla si cada archivo fuera muy pequeño, evaluaría prescindir de Cloud Functions y Cloud SQL. Podría usar directamente Cloud Storage para almacenar los archivos y una herramienta de inteligencia de negocios conectada a BigQuery, o incluso procesar los datos con hojas de cálculo si el volumen es mínimo.
+
+¿Tiene alguna duda sobre cómo se conectan estos componentes en Google Cloud?
+
+Loading content

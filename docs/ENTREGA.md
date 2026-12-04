@@ -12,9 +12,10 @@
 ## Evidencias que requieren sus cuentas y ejecución real
 
 - [ ] Copia del laboratorio en Drive y prueba auténtica de Gemini en Colab.
-- [ ] Enlace al repositorio público del equipo con los archivos descomprimidos.
-- [ ] URL real de Render; captura del servicio con **Free** y despliegue completado.
-- [ ] Capturas de Diseñar, Plantillas, Revisar y Preguntar con la app publicada.
+- [x] Enlace al repositorio público del equipo con los archivos descomprimidos.
+- [x] URL real de Render y despliegue completado en `free` (verificado por API).
+- [ ] Captura manual del panel de Render con la etiqueta Free, sin secretos.
+- [x] Capturas de Diseñar, Plantillas, Revisar y Preguntar con la app publicada.
 - [ ] Paso 26: descripción del proyecto propio, diagrama, decisiones y revisión 8/8 justificada.
 - [ ] Paso 27: frase del índice vectorial, respuesta real sobre caída de zona y comparación con Render.
 - [ ] Paso 28: commit, Auto-Deploy y subtítulo modificado en la URL publicada.
@@ -26,13 +27,13 @@
 
 | Campo | Valor |
 |---|---|
-| Repositorio | Pendiente |
-| URL de Render | Pendiente |
+| Repositorio | https://github.com/kewin-gacha/proyecto-programacion-en-la-nube |
+| URL de Render | https://arquitecto-nube.onrender.com/ |
 | Copia de Colab | Pendiente |
-| Modelo comprobado en la cuenta | Pendiente |
-| Fecha y resultado de prueba real | Pendiente |
+| Modelo comprobado en la cuenta | gemini-3.5-flash-lite, desde Render |
+| Fecha y resultado de prueba real | 3 dic. 2026, conexión + diseño + chat aprobados |
 | Commit de Auto-Deploy | Pendiente |
 | Video de YouTube | Pendiente |
 | Entrega en Moodle | Pendiente |
 
-Las capturas incluidas en `docs/evidencias` corresponden al entorno de desarrollo, sin API. No prueban una publicación en Render ni una llamada real a Gemini.
+Las capturas iniciales de `docs/evidencias` corresponden al desarrollo sin API. Las de `docs/evidencias/render` acreditan las pruebas sobre Render con respuestas reales de Gemini; ver PUBLICACION.md.

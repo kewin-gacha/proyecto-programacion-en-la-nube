@@ -1,0 +1,12 @@
+{
+  "url": "https://arquitecto-nube.onrender.com/",
+  "clave_configurada": false,
+  "pruebas": [
+    "Inicio",
+    "Plantillas",
+    "Descarga ZIP",
+    "Revisión 8/8"
+  ],
+  "errores_javascript": [],
+  "gemini_real_probado": false
+}

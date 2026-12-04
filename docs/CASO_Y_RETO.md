@@ -75,3 +75,11 @@ Guía para contrastarla: identifique qué componentes son zonales, regionales o 
 La plantilla “Esta app en la nube” descompone contenedor, construcción, registro de imágenes, secretos y logs. En Render, el servicio integra construcción de la imagen desde GitHub, ejecución del contenedor, exposición HTTPS, variables de entorno y registros. Gemini sigue siendo una API externa y GitHub sigue alojando el código. Render no equivale a haber creado IAM, VPC, backups y una arquitectura multizona en Google Cloud. En Free tampoco debemos atribuirle garantías de disponibilidad no verificadas.
 
 Para una migración a Google Cloud podrían separarse construcción (Cloud Build), registro (Artifact Registry), ejecución (Cloud Run), secretos (Secret Manager) y logs (Cloud Logging). Esa es una comparación conceptual; no se han desplegado esos recursos ni se ha calculado su costo.
+
+## Ejecución real en Render y lectura crítica
+
+La prueba publicada sí utilizó Gemini. La propuesta de ventas eligió Cloud Storage, Cloud Run functions, Cloud SQL, Cloud Monitoring y Secret Manager, más dos componentes externos. El informe y el diagrama reales están en `evidencias/render/proyecto-ventas-*`. Antes de adoptarla faltaría concretar el disparador del lote, cómo se sabe que llegaron los 15 archivos, deduplicación y recuperación.
+
+Para esa propuesta, las categorías ausentes son IAM, red privada, CI/CD y presupuestos. Agregar `IAM`, `VPC`, `Cloud Build` y `Cloud Billing` basta para completar las reglas; no hace falta añadir otro cómputo o duplicar el monitoreo para elevar el puntaje. Un puntaje máximo sigue sin demostrar que esos controles se configuraron.
+
+También se ejecutó el caso de sensores con prioridad Alta disponibilidad y se guardó la respuesta real en `evidencias/render/reto-sensores-respuesta.txt`. La respuesta de Gemini afirma que el diseño resistiría una falla zonal, pero **esa afirmación no está demostrada**: la app no inspecciona regiones, replicación ni configuraciones. La afirmación sobre relanzar automáticamente una función en otra zona tampoco debe repetirse como garantía del proyecto. En la exposición, expliquen qué habría que verificar en cada servicio y cómo se probaría recuperación, reintentos, idempotencia, RTO y RPO. Una respuesta generada es material para revisar, no evidencia de tolerancia a fallos.

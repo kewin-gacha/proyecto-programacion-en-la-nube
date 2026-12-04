@@ -5,6 +5,10 @@ Aplicación académica que convierte la descripción de un proyecto de datos o I
 **Equipo:** María José Zea · Kewin Damian Gacha Guayacan · Juan Felipe Peña · Angelo Pedroza.  
 **Curso:** Computación en la Nube · Facultad de Estadística · Universidad Santo Tomás.
 
+**Aplicación publicada:** https://arquitecto-nube.onrender.com/  
+**Repositorio:** https://github.com/kewin-gacha/proyecto-programacion-en-la-nube  
+**Operación y evidencias:** [PUBLICACION.md](docs/PUBLICACION.md).
+
 ![Interfaz de la aplicación](docs/evidencias/01-inicio.png)
 
 ## Ejecutar
@@ -86,4 +90,4 @@ El desarrollo parte de los archivos `%%writefile` del **Laboratorio_Arquitecto_N
 
 Los servicios del catálogo proceden del material docente. Son equivalencias funcionales aproximadas; no se ha consultado la web para certificar cada nombre o tarifa actual. La app no crea recursos, no lee cuentas de nube y no consulta fuentes de internet. Los diagramas no son despliegues y **8/8 no certifica seguridad ni alta disponibilidad**. El filtro de datos personales es parcial: no introduzca información reservada.
 
-Documentos de entrega: [caso y reto](docs/CASO_Y_RETO.md), [guion del video](docs/GUION_VIDEO.md), [arquitectura técnica](docs/ARQUITECTURA.md) y [lista de evidencias](docs/ENTREGA.md). Las capturas locales acreditan solo pruebas locales; faltan las evidencias reales de Colab, Gemini y Render hasta conectar las cuentas.
+Documentos de entrega: [caso y reto](docs/CASO_Y_RETO.md), [guion del video](docs/GUION_VIDEO.md), [arquitectura técnica](docs/ARQUITECTURA.md) y [lista de evidencias](docs/ENTREGA.md). Las capturas locales acreditan pruebas locales. Las nuevas evidencias en `docs/evidencias/render` corresponden al servicio publicado y se detallan en `docs/PUBLICACION.md`. La ejecución en Colab, el caso propio definitivo y la grabación del video requieren participación del equipo.

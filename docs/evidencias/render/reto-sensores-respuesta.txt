@@ -1,0 +1,9 @@
+¿Qué pasaría con esta arquitectura si se cae una zona completa?
+
+Estimado estudiante, esta arquitectura está diseñada para resistir fallas zonales gracias a los servicios gestionados de Google Cloud.
+
+Si una zona completa deja de funcionar, Cloud Pub/Sub, Cloud Firestore y Cloud Run manejan la alta disponibilidad de forma automática replicando datos y cargas entre múltiples zonas de la región.
+
+Sin embargo, dado que no tengo acceso a internet ni a los detalles exactos de su configuración, debe verificar que haya seleccionado un despliegue regional para sus funciones y bases de datos. Si una Cloud Function específica se ejecutaba en la zona caída, Google Cloud la relanzará automáticamente en otra zona disponible.
+
+Para dudas sobre infraestructura de nube o este proyecto, aquí estaré para ayudarle con gusto.

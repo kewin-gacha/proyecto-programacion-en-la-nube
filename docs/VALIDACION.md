@@ -1,5 +1,7 @@
 # Registro de validación
 
+**Actualización:** la publicación en GitHub y Render y las llamadas reales a Gemini ya se completaron. Consulte [PUBLICACION.md](PUBLICACION.md) para enlaces y evidencias; las secciones siguientes conservan el registro inicial y sus límites.
+
 Fecha de trabajo: **3 de diciembre de 2026, America/Bogota**. Entorno de desarrollo del chat; no se usó el PC local del usuario. Las comprobaciones autenticadas externas siguen pendientes.
 
 ## Código
@@ -47,11 +49,11 @@ La presentación PPTX se reabrió con `python-pptx`: 11 diapositivas, textos y f
 
 | Comprobación | Estado |
 |---|---|
-| Clave de AI Studio y modelo accesible en esa cuenta | Pendiente |
-| Llamada real desde Inicio, Diseñar y Preguntar | Pendiente |
+| Clave de AI Studio y modelo accesible en esa cuenta | Comprobado desde Render |
+| Llamada real desde Inicio, Diseñar y Preguntar | Comprobado; evidencia en `evidencias/render` |
 | Laboratorio ejecutado en una copia propia de Colab/Drive | Pendiente |
-| Código publicado en GitHub | Pendiente |
-| Servicio Render Free, URL y continuidad sin Colab | Pendiente |
+| Código publicado en GitHub | Publicado; CI inicial aprobada |
+| Servicio Render Free, URL y continuidad sin Colab | Publicado y probado desde URL pública |
 | Auto-Deploy, caso propio y reto con respuestas reales | Pendiente |
 | Video público y entrega en Moodle | Pendiente |
 
