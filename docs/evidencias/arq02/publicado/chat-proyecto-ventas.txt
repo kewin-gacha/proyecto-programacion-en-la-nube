@@ -1,0 +1,5 @@
+¿Por qué este diseño es adecuado para lotes diarios y qué alternativa más sencilla evaluarías si cada CSV fuera pequeño?
+
+Estimado estudiante, este diseño es adecuado para lotes diarios porque usa una arquitectura sin servidor. Google Cloud Storage recibe los archivos CSV, activando Cloud Functions solo cuando es necesario, lo que evita pagar por servidores encendidos todo el tiempo y procesa la información de forma automática en la noche.
+
+Si cada archivo CSV fuera muy pequeño, una alternativa más sencilla sería prescindir de Cloud Functions. Podría cargar los archivos directamente desde Cloud Storage hacia BigQuery usando la herramienta de carga integrada o una consulta SQL programada, simplificando el código y reduciendo los componentes a mantener.

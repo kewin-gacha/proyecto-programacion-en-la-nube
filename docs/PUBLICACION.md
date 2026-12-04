@@ -60,3 +60,11 @@ Ampliación del proyecto: identidad editorial industrial, diagramas numerados, L
 - Cuaderno de construcción actualizado: 43 celdas, módulos nuevos y fuentes con licencia OFL.
 
 La identidad se documenta en GUIA_VISUAL_ARQ02.md y la metodología en VALOR_AGREGADO_ARQ02.md. El registro final de publicación se entrega con el paquete descargable; las pruebas locales no sustituyen la verificación del servicio en Render.
+
+### Cierre verificado de la versión 2.0
+
+El despliegue `dep-dc9cjjom7kps73fr5mp0` quedó **live** con el commit de código `47c3597e5844cc81a2657641b13fd2f6af863c1e`. [GitHub Actions](https://github.com/kewin-gacha/proyecto-programacion-en-la-nube/actions/runs/47351121618) aprobó las 52 pruebas, la construcción y el arranque del contenedor con UID 10001 y tres fuentes TTF disponibles.
+
+El navegador completó el laboratorio y las descargas en la URL pública, además de 246 comprobaciones de contraste. Gemini respondió realmente a la conexión, generó una arquitectura estructurada y respondió en el chat. El primer recorrido concurrente de IA agotó la espera del navegador; la repetición secuencial se completó. No se presenta como una prueba de carga.
+
+El primer intento de despliegue falló por permisos de la carpeta de fuentes; se corrigieron y se verificó el reemplazo saludable. Las evidencias finales están en `evidencias/arq02/publicado/VALIDACION_FINAL.json`. Los commits posteriores de documentos o presentación pueden omitir CI y Render con marcadores explícitos: no modifican el código desplegado.

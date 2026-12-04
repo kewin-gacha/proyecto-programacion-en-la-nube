@@ -1,0 +1,39 @@
+{
+  "fecha": "2026-12-04",
+  "zona_horaria": "America/Bogota",
+  "url": "https://arquitecto-nube.onrender.com/",
+  "version": "2.0",
+  "despliegue": "dep-dc9cjjom7kps73fr5mp0",
+  "estado": "live",
+  "trigger": "new_commit",
+  "commit_codigo": "47c3597e5844cc81a2657641b13fd2f6af863c1e",
+  "ci": "https://github.com/kewin-gacha/proyecto-programacion-en-la-nube/actions/runs/47351121618",
+  "ci_estado": "success",
+  "pruebas_codigo": 52,
+  "comprobaciones_contraste_local": 308,
+  "comprobaciones_contraste_render": 246,
+  "navegador": [
+    "CTA de navegación",
+    "Carga de arquitectura",
+    "Matriz neutral y empate",
+    "Alcance por conexiones",
+    "Plan de validación",
+    "Descarga de dossier",
+    "Móvil 390px"
+  ],
+  "gemini_real": [
+    "Conexión",
+    "Diseño estructurado",
+    "Chat con contexto"
+  ],
+  "incidencias_resueltas": [
+    "Permisos de lectura de fuentes en el contenedor"
+  ],
+  "observacion": "El primer recorrido de IA concurrente agotó la espera del navegador; el recorrido secuencial se completó. No es una prueba de carga ni una garantía de disponibilidad.",
+  "pendientes_equipo": [
+    "Ejecución de copia propia en Colab",
+    "Confirmación del caso definitivo",
+    "Captura Free del panel",
+    "Grabación y entrega del video en Moodle"
+  ]
+}

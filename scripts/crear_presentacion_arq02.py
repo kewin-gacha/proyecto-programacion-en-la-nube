@@ -30,6 +30,9 @@ FONTS={'display':('Barlow Condensed','BarlowCondensed-Bold.ttf'),
 for key,(_,file) in FONTS.items():pdfmetrics.registerFont(TTFont(key,str(ROOT/'assets/fonts'/file)))
 notes=json.loads((OUT/'notas_presentacion.json').read_text())
 prs=Presentation();prs.slide_width=Pt(W);prs.slide_height=Pt(H)
+prs.core_properties.title='ARQ / NUBE — Arquitecto en la nube'
+prs.core_properties.author='Equipo USTA'
+prs.core_properties.subject='Computación en la Nube — Dossier de decisiones'
 pdf=canvas.Canvas(str(OUT/'Presentacion_ARQ_NUBE.pdf'),pagesize=(W,H))
 pdf.setTitle('ARQ / NUBE — Arquitecto en la nube');pdf.setAuthor('Equipo USTA')
 manifest=[];slide=None;num=0;bg=None
@@ -172,11 +175,20 @@ text(505,185,400,25,'ESQUEMA RESUMIDO / PYDANTIC',10,'mono',ORANGE)
 text(505,237,395,180,'titulo: str\ncomponentes: list[Componente]\nconexiones: list[Conexion]\ndecisiones: list[Decision]\nriesgos: list[str]\npasos: list[str]',16,'mono',WHITE,leading=1.45)
 finish()
 
-# 06 — caso real conservado / datos ficticios
+# 06 — vista simplificada nativa del caso real conservado / datos ficticios
 new(INK,'05 / CASO FICTICIO — RESPUESTA REAL CONSERVADA');title('VENTAS / UN LOTE CADA NOCHE.')
 text(36,190,175,90,'15',92,'display',ORANGE);text(39,284,164,35,'PUNTOS DE ATENCIÓN',10,'mono',WHITE)
 text(36,334,175,90,'20',92,'display',ORANGE);text(39,429,164,35,'ANALISTAS / DÍA SIGUIENTE',10,'mono',WHITE)
-image(ASSETS/'caso-ventas.png',235,176,689,291)
+for xx,etiqueta,servicio,accent in [(244,'OBJETOS','Cloud Storage',False),(478,'FUNCIÓN','Cloud Run functions',True),(712,'DATOS SQL','Cloud SQL',False)]:
+    rect(xx,190,212,112,ORANGE if accent else PAPER)
+    text(xx+14,206,184,48,etiqueta,34,'display',INK)
+    text(xx+14,264,184,28,servicio,15,'sans',INK)
+text(458,231,20,28,'→',20,'mono',ORANGE);text(691,231,20,28,'→',20,'mono',ORANGE)
+for xx,t,servicio in [(329,'SECRETOS','Secret Manager'),(624,'OBSERVABILIDAD','Cloud Monitoring')]:
+    rect(xx,353,260,90,'1B1B19','77736A')
+    text(xx+14,364,232,35,t,28,'display',WHITE);text(xx+14,407,232,25,servicio,16,'sans',WHITE)
+line(459,353,559,302,'CECAC0',1.2);line(607,302,753,353,'CECAC0',1.2)
+text(245,460,677,24,'VISTA SIMPLIFICADA / PLANO COMPLETO Y FLUJOS EN EL DOSSIER',9,'mono','C9C5BA')
 finish()
 
 # 07 — valor
@@ -197,12 +209,18 @@ text(623,245,280,98,'Σ (peso × juicio)\n────────────�
 text(623,375,280,75,'Inicio neutral: empate.\nRetirar un criterio permite\nexaminar la sensibilidad.',17,'sans',WHITE)
 text(45,462,510,20,'JUICIOS DEL EQUIPO / NO SON BENCHMARKS NI PRECIOS',9,'mono',MUTED);finish()
 
-# 09 — alcance
+# 09 — subgrafo editable: nodo examinado y sus destinos alcanzables
 new(INK,'08 / LABORATORIO — EXAMINAR');title('ALCANCE, NO CERTEZA.')
-image(ASSETS/'alcance.png',36,170,649,303)
+rect(36,251,221,112,ORANGE);text(52,270,190,44,'API',45,'display',INK);text(52,326,190,23,'Cloud Run',16,'sans',INK)
+for yy,t,serv in [(177,'BASE DE DATOS','Cloud SQL'),(358,'SECRETOS','Secret Manager')]:
+    rect(360,yy,310,111,PAPER)
+    text(378,yy+18,274,44,t,34,'display');text(378,yy+71,274,28,serv,17)
+line(257,288,360,233,'CECAC0',1.5);line(257,330,360,414,'CECAC0',1.5)
+text(317,242,28,26,'→',20,'mono',ORANGE);text(317,391,28,26,'→',20,'mono',ORANGE)
 rect(713,169,211,304,ORANGE);text(731,178,175,120,'02',127,'display',INK)
 text(731,313,175,62,'COMPONENTES\nALCANZABLES',27,'display',INK,leading=.96)
 text(731,392,175,64,'Seguir las flechas\nno demuestra una\nfalla real.',16,'sans',INK)
+text(40,468,640,20,'SUBGRAFO DE LA REFERENCIA WEB / NO REPRESENTA REDUNDANCIA',8.5,'mono','C9C5BA')
 finish()
 
 # 10 — validación

@@ -1,0 +1,36 @@
+{
+  "url": "https://arquitecto-nube.onrender.com/",
+  "gemini_real": true,
+  "caso": "Una cooperativa consolida cada noche archivos CSV de ventas de 15 puntos de atención. Veinte analistas consultan un tablero de indicadores al día siguiente; no se necesita procesamiento en tiempo real. Los originales se conservan para reprocesar un lote fallido y los agregados se consultan mediante SQL. Buscamos bajo costo, permisos por rol y alertas si una carga falla. Solo usamos datos ficticios para la demostración.",
+  "titulo": "Consolidación nocturna de ventas para cooperativa",
+  "componentes": 6,
+  "conexion_verdadera": true,
+  "diseno_estructurado": true,
+  "zip_descargado": true,
+  "revision_final": "8/8 por presencia",
+  "servicios_iniciales": [
+    "Cloud Storage",
+    "Cloud Run functions",
+    "BigQuery",
+    "Cloud Logging",
+    "Identity and Access Management (IAM)"
+  ],
+  "servicios_revision": [
+    "Cloud Storage",
+    "Cloud Run functions",
+    "BigQuery",
+    "Cloud Logging",
+    "Identity and Access Management (IAM)",
+    "Secret Manager",
+    "Virtual Private Cloud (VPC)",
+    "Cloud Build",
+    "Cloud Billing (presupuestos y alertas)"
+  ],
+  "chat_con_contexto": true,
+  "adiciones_minimas": [
+    "Secret Manager",
+    "Virtual Private Cloud (VPC)",
+    "Cloud Build",
+    "Cloud Billing (presupuestos y alertas)"
+  ]
+}
