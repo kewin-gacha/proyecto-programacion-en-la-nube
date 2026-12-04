@@ -56,3 +56,20 @@ for x in ['Abrir la app antes de grabar para permitir el arranque de Free.','Usa
 d.save(out/'Guion_ARQ_NUBE.docx');(out/'Guion_ARQ_NUBE.md').write_text('\n'.join(md)+'\n')
 assert len(Document(out/'Guion_ARQ_NUBE.docx').paragraphs)>50
 print('Guion DOCX/Markdown y notas de 15 diapositivas listos.')
+
+# Fichas individuales para repartir la exposición sin buscar dentro del guion completo.
+import unicodedata
+fichas=out/'guiones_individuales';fichas.mkdir(exist_ok=True)
+for autor in dict.fromkeys(n['autor'] for n in notas):
+    nombre=unicodedata.normalize('NFKD',autor).encode('ascii','ignore').decode().replace(' ','_')
+    partes=[(i,n) for i,n in enumerate(notas,1) if n['autor']==autor]
+    lineas=[f'# {autor} — ARQ / NUBE','',
+            'Diapositivas: '+', '.join(str(i).zfill(2) for i,n in partes)+'.','',
+            'Ensaye con sus palabras. Mantenga las distinciones entre propuesta, cálculo y evidencia.','']
+    doc=Document();doc.styles['Normal'].font.name='Calibri';doc.styles['Normal'].font.size=Pt(11)
+    doc.add_heading('ARQ / NUBE',0);doc.add_paragraph(autor,'Subtitle')
+    for i,n in partes:
+        lineas.extend([f"## {i:02} / {n['titulo']} · {n['tiempo']}",'',n['guion'],'',f"En pantalla: {n['accion']}",''])
+        doc.add_heading(f"{i:02} / {n['titulo']}",1);doc.add_paragraph(n['tiempo']);doc.add_paragraph(n['guion']);doc.add_paragraph('En pantalla: '+n['accion'])
+    (fichas/(nombre+'.md')).write_text('\n'.join(lineas)+'\n');doc.save(fichas/(nombre+'.docx'))
+print('Cuatro fichas individuales generadas en DOCX y Markdown.')
